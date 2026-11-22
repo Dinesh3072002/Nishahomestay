@@ -455,3 +455,142 @@ if (reviewTrack) {
     syncMotionControl();
   }
 }
+
+/* --- Three-Language Switcher & Real-Time Dynamic Translation Engine --- */
+function initLanguageSwitcher() {
+  const langBtn = document.getElementById('langBtn');
+  const langDropdown = document.getElementById('langDropdown');
+  const langOptions = document.querySelectorAll('.lang-option');
+
+  if (!langBtn || !langDropdown) return;
+
+  function closeDropdown() {
+    langDropdown.hidden = true;
+    langBtn.setAttribute('aria-expanded', 'false');
+  }
+
+  function openDropdown() {
+    langDropdown.hidden = false;
+    langBtn.setAttribute('aria-expanded', 'true');
+  }
+
+  langBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (langDropdown.hidden) {
+      openDropdown();
+    } else {
+      closeDropdown();
+    }
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!langDropdown.hidden && !e.target.closest('#langSelector')) {
+      closeDropdown();
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !langDropdown.hidden) {
+      closeDropdown();
+      langBtn.focus();
+    }
+  });
+
+  window.setLanguage = function(lang) {
+    if (!['en', 'ta', 'hi'].includes(lang)) lang = 'en';
+    try {
+      localStorage.setItem('nisha_language', lang);
+    } catch (e) {}
+
+    document.documentElement.lang = lang;
+
+    const labels = {
+      en: { full: 'English', code: 'EN' },
+      ta: { full: 'தமிழ்', code: 'தமிழ்' },
+      hi: { full: 'हिन्दी', code: 'हिन्दी' }
+    };
+
+    const labelSpan = langBtn.querySelector('.lang-label-text');
+    const codeSpan = langBtn.querySelector('.lang-code-text');
+    if (labelSpan) labelSpan.textContent = labels[lang].full;
+    if (codeSpan) codeSpan.textContent = labels[lang].code;
+
+    langOptions.forEach(opt => {
+      opt.classList.toggle('active', opt.dataset.lang === lang);
+    });
+
+    closeDropdown();
+
+    if (window.NISHA_TRANSLATIONS && window.NISHA_TRANSLATIONS[lang]) {
+      const dict = window.NISHA_TRANSLATIONS[lang];
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) {
+          if (key.endsWith('_html') || el.dataset.i18nHtml === 'true') {
+            el.innerHTML = dict[key];
+          } else {
+            const svg = el.querySelector('svg');
+            const arrowSpan = el.querySelector('span:not(.lang-label-text):not(.lang-code-text)');
+            if (svg && arrowSpan) {
+              el.childNodes.forEach(node => {
+                if (node.nodeType === Node.TEXT_NODE && node.textContent.trim()) {
+                  node.textContent = ' ' + dict[key] + ' ';
+                }
+              });
+            } else if (svg) {
+              const svgHtml = svg.outerHTML;
+              el.innerHTML = svgHtml + ' ' + dict[key];
+            } else if (arrowSpan && el.classList.contains('nav-whatsapp')) {
+              el.innerHTML = dict[key] + ' <span>→</span>';
+            } else {
+              el.textContent = dict[key];
+            }
+          }
+        }
+      });
+
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.getAttribute('data-i18n-placeholder');
+        if (dict[key]) {
+          el.placeholder = dict[key];
+        }
+      });
+
+      document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+        const key = el.getAttribute('data-i18n-aria');
+        if (dict[key]) {
+          el.setAttribute('aria-label', dict[key]);
+        }
+      });
+    }
+
+    trackSeoEvent('language_change', { language: lang, page_url: window.location.pathname });
+    window.dispatchEvent(new CustomEvent('nisha_language_changed', { detail: { language: lang } }));
+  };
+
+  langOptions.forEach(opt => {
+    opt.addEventListener('click', (e) => {
+      e.stopPropagation();
+      window.setLanguage(opt.dataset.lang);
+    });
+  });
+
+  let savedLang = 'en';
+  try {
+    savedLang = localStorage.getItem('nisha_language') || 'en';
+  } catch (e) {}
+
+  if (savedLang && savedLang !== 'en') {
+    window.setLanguage(savedLang);
+  } else {
+    window.setLanguage('en');
+  }
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initLanguageSwitcher);
+} else {
+  initLanguageSwitcher();
+}
+
