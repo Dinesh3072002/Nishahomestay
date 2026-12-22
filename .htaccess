@@ -8,8 +8,8 @@
 
   # Enforce trailing slash on subfolders
   RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_URI} !(.[a-zA-Z0-9]{1,5}|/)$
-  RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1/ [R=301,L]
+  RewriteCond %{REQUEST_URI} !(\.[a-zA-Z0-9]{1,5}|/)$
+  RewriteRule ^(.+)$ https://%{HTTP_HOST}/$1/ [R=301,L]
 </IfModule>
 
 # 2. Custom 404 Error Document

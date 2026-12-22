@@ -79,19 +79,38 @@ window.getNishaDistance = function(key) {
 };
 
 /* --- Google Analytics 4 & Conversion Tracking Framework --- */
+const GA4_MEASUREMENT_ID = 'G-DC5HGC9RF1';
 window.dataLayer = window.dataLayer || [];
-function gtag(){ dataLayer.push(arguments); }
+window.gtag = window.gtag || function(){ window.dataLayer.push(arguments); };
+
+function sanitizeGaParams(params = {}) {
+  const sanitized = {};
+  const prohibited = new Set([
+    'name', 'customer_name', 'full_name',
+    'phone', 'mobile', 'tel', 'whatsapp', 'guest_phone',
+    'email', 'mail', 'message', 'msg', 'text',
+    'link_url', 'url', 'whatsapp_url', 'full_url'
+  ]);
+  for (const [key, val] of Object.entries(params)) {
+    if (prohibited.has(key.toLowerCase())) continue;
+    if (typeof val === 'string') {
+      if (/wa\.me\/|\?text=|[^\s@]+@[^\s@]+\.[^\s@]+/i.test(val)) continue;
+    }
+    sanitized[key] = val;
+  }
+  return sanitized;
+}
 
 function trackSeoEvent(eventName, params = {}) {
-  const sanitized = {};
-  const prohibited = ['name', 'phone', 'mobile', 'email', 'message'];
-  for (const [key, val] of Object.entries(params)) {
-    if (!prohibited.includes(key.toLowerCase())) {
-      sanitized[key] = val;
-    }
-  }
+  const sanitized = sanitizeGaParams(params);
   if (typeof window.gtag === 'function') {
-    window.gtag('event', eventName, sanitized);
+    const gaParams = Object.assign({}, sanitized, {
+      send_to: GA4_MEASUREMENT_ID
+    });
+    if (['click_to_call', 'whatsapp_click', 'click_directions', 'booking_form_submit'].includes(eventName)) {
+      gaParams.transport_type = 'beacon';
+    }
+    window.gtag('event', eventName, gaParams);
   }
   window.dispatchEvent(new CustomEvent('seo_analytics_event', {
     detail: { eventName, params: sanitized }
@@ -171,9 +190,9 @@ if ('IntersectionObserver' in window) {
 }
 
 // Subpage direct view tracking
-if (window.location.pathname.includes('/rooms')) {
+if (/\/rooms\/?$/.test(window.location.pathname)) {
   trackSeoEvent('view_rooms', { page_type: 'rooms_landing_page' });
-} else if (window.location.pathname.includes('/location')) {
+} else if (/\/location\/?$/.test(window.location.pathname)) {
   trackSeoEvent('view_location', { page_type: 'location_landing_page' });
 }
 
@@ -197,6 +216,19 @@ if (menu && nav) {
   });
   nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
 }
+
+function syncActivePricingNav() {
+  const pricingLinks = document.querySelectorAll('#nav a[data-i18n="nav_pricing"]');
+  const isPricingHash = window.location.hash === '#pricing';
+  pricingLinks.forEach(link => link.classList.toggle('nav-active', isPricingHash));
+}
+syncActivePricingNav();
+window.addEventListener('hashchange', syncActivePricingNav);
+document.querySelectorAll('#nav a[href*="#pricing"]').forEach(link => {
+  link.addEventListener('click', () => {
+    document.querySelectorAll('#nav a[data-i18n="nav_pricing"]').forEach(l => l.classList.add('nav-active'));
+  });
+});
 document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
 matchMedia('(min-width: 1101px)').addEventListener('change', e => { if (e.matches) closeMenu(); });
 
@@ -300,18 +332,27 @@ document.querySelectorAll('#bookingForm, #popupBookingForm').forEach(form => {
     if (checkin) checkin.min = localDate(new Date());
     if (!form.reportValidity()) return;
     if (checkout && checkin && checkout.value <= checkin.value) {
-      checkout.setCustomValidity('Please choose a check-out date after check-in.');
+      const lang = document.documentElement.lang || 'en';
+      const msg = (window.NISHA_TRANSLATIONS && window.NISHA_TRANSLATIONS[lang] && window.NISHA_TRANSLATIONS[lang].val_checkout_after)
+        ? window.NISHA_TRANSLATIONS[lang].val_checkout_after
+        : 'Please choose a check-out date after check-in.';
+      checkout.setCustomValidity(msg);
       checkout.reportValidity();
       return;
     }
     const data = new FormData(form);
     
     // Track submission without any PII (no name, no phone, no message)
-    trackSeoEvent('booking_form_submit', {
+    const submitParams = {
       form_id: form.id,
       guest_count: String(data.get('guests') || ''),
       has_dates: Boolean(data.get('checkin') && data.get('checkout'))
-    });
+    };
+    if (checkin && checkout && checkin.value && checkout.value) {
+      const stayDays = Math.round((new Date(checkout.value + 'T12:00:00') - new Date(checkin.value + 'T12:00:00')) / 86400000);
+      if (stayDays > 0) submitParams.stay_length_days = stayDays;
+    }
+    trackSeoEvent('booking_form_submit', submitParams);
 
     const message = `Nisha Home Stay – Booking Enquiry\n\nName: ${String(data.get('name')).trim()}\nPhone: ${String(data.get('phone')).trim()}\nCheck-in: ${data.get('checkin')}\nCheck-out: ${data.get('checkout')}\nGuests: ${data.get('guests')}\nMessage: ${String(data.get('message') || '').trim()}\n\nPlease confirm availability and the total price.`;
     markPrompted();
@@ -374,9 +415,15 @@ if (reviewTrack) {
       card.setAttribute('aria-roledescription', 'slide');
       card.setAttribute('aria-label', `${index + 1} of ${reviews.length}`);
     });
+    function getT(key, fallback) {
+      const lang = document.documentElement.lang || 'en';
+      return (window.NISHA_TRANSLATIONS && window.NISHA_TRANSLATIONS[lang] && window.NISHA_TRANSLATIONS[lang][key]) || fallback;
+    }
     const controls = document.createElement('div');
     controls.className = 'review-controls';
-    controls.innerHTML = '<button type="button" class="review-prev" aria-label="Previous reviews" aria-controls="reviewSlider">←</button><div class="review-dots" aria-label="Choose reviews"></div><button type="button" class="review-next" aria-label="Next reviews" aria-controls="reviewSlider">→</button><button type="button" class="review-autoplay">Pause slideshow</button>';
+    controls.innerHTML = `<button type="button" class="review-prev" aria-label="${getT('carousel_prev', 'Previous reviews')}" data-i18n-aria="carousel_prev" aria-controls="reviewSlider">←</button><div class="review-dots" aria-label="Choose reviews"></div><button type="button" class="review-next" aria-label="${getT('carousel_next', 'Next reviews')}" data-i18n-aria="carousel_next" aria-controls="reviewSlider">→</button><button type="button" class="review-autoplay">${getT('carousel_pause', 'Pause slideshow')}</button>`;
+    reviewTrack.setAttribute('aria-label', getT('carousel_label', 'Guest reviews'));
+    reviewTrack.setAttribute('data-i18n-aria', 'carousel_label');
     reviewTrack.after(controls);
     const dots = controls.querySelector('.review-dots');
     const autoplayButton = controls.querySelector('.review-autoplay');
@@ -418,7 +465,11 @@ if (reviewTrack) {
     }
     controls.querySelector('.review-prev').addEventListener('click', () => showReview(reviewIndex - 1));
     controls.querySelector('.review-next').addEventListener('click', () => showReview(reviewIndex + 1));
-    function updateAutoplayLabel() { autoplayButton.textContent = reviewPaused ? 'Play slideshow' : 'Pause slideshow'; }
+    function updateAutoplayLabel() { autoplayButton.textContent = reviewPaused ? getT('carousel_play', 'Play slideshow') : getT('carousel_pause', 'Pause slideshow'); }
+    window.addEventListener('nisha_language_changed', () => {
+      if (motionPreference.matches) autoplayButton.textContent = getT('carousel_paused', 'Motion paused');
+      else updateAutoplayLabel();
+    });
     autoplayButton.addEventListener('click', () => { reviewPaused = !reviewPaused; updateAutoplayLabel(); scheduleReviews(); });
     reviewTrack.addEventListener('keydown', event => {
       if (event.target !== reviewTrack || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
@@ -449,7 +500,7 @@ if (reviewTrack) {
     rebuildReviewDots();
     function syncMotionControl(){
       autoplayButton.disabled = motionPreference.matches;
-      if (motionPreference.matches) autoplayButton.textContent = 'Motion paused';
+      if (motionPreference.matches) autoplayButton.textContent = getT('carousel_paused', 'Motion paused');
     }
     motionPreference.addEventListener('change', syncMotionControl);
     syncMotionControl();
@@ -497,7 +548,7 @@ function initLanguageSwitcher() {
   });
 
   window.setLanguage = function(lang) {
-    if (!['en', 'ta', 'hi'].includes(lang)) lang = 'en';
+    if (!['en', 'ta', 'hi', 'ml'].includes(lang)) lang = 'en';
     try {
       localStorage.setItem('nisha_language', lang);
     } catch (e) {}
@@ -507,7 +558,8 @@ function initLanguageSwitcher() {
     const labels = {
       en: { full: 'English', code: 'EN' },
       ta: { full: 'தமிழ்', code: 'தமிழ்' },
-      hi: { full: 'हिन्दी', code: 'हिन्दी' }
+      hi: { full: 'हिन्दी', code: 'हिन्दी' },
+      ml: { full: 'മലയാളം', code: 'ML' }
     };
 
     const labelSpan = langBtn.querySelector('.lang-label-text');
@@ -516,7 +568,11 @@ function initLanguageSwitcher() {
     if (codeSpan) codeSpan.textContent = labels[lang].code;
 
     langOptions.forEach(opt => {
-      opt.classList.toggle('active', opt.dataset.lang === lang);
+      const isActive = opt.dataset.lang === lang;
+      opt.classList.toggle('active', isActive);
+      if (opt.hasAttribute('aria-selected') || opt.getAttribute('role') === 'option') {
+        opt.setAttribute('aria-selected', String(isActive));
+      }
     });
 
     closeDropdown();

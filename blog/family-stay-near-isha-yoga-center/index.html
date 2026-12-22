@@ -4,6 +4,29 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="#18221d" name="theme-color"/>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DC5HGC9RF1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.gtag = gtag;
+  (function(){
+    try {
+      var u = new URL(window.location.href);
+      var changed = false;
+      ['name','phone','mobile','tel','email','mail','message','msg','text','whatsapp'].forEach(function(k){
+        if (u.searchParams.has(k)) { u.searchParams.delete(k); changed = true; }
+      });
+      if (changed && window.history && window.history.replaceState) {
+        window.history.replaceState(null, '', u.pathname + u.search + u.hash);
+      }
+    } catch (e) {}
+  })();
+  gtag('js', new Date());
+  gtag('config', 'G-DC5HGC9RF1', {
+    page_referrer: document.referrer ? document.referrer.split('?')[0] : ''
+  });
+</script>
 <title>Family Accommodation Near Isha Yoga Center | Nisha Home Stay</title>
 <meta content="Traveling with family to Isha Yoga Center? Complete guide on choosing spacious 1BHK family homestays accommodating up to 7 guests in Semmedu with kitchen &amp; attached baths." name="description"/>
 <meta content="Nisha Home Stay Editorial Team" name="author"/>
@@ -36,9 +59,10 @@
 <meta content="https://www.nishahomestay.com/images/hero.webp" name="twitter:image"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans+Devanagari:wght@400;500;600;700&amp;family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
 <link href="../../style.css" rel="stylesheet"/>
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -47,7 +71,7 @@
       "name": "Nisha Home Stay",
       "image": "https://www.nishahomestay.com/images/hero.webp",
       "telephone": "+916381397636",
-      "priceRange": "₹1,500 - ₹3,500 per day",
+      "priceRange": "₹1500 - ₹3500",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "330/1, NGR Street",
@@ -62,14 +86,23 @@
         "longitude": 76.7594586
       },
       "hasMap": "https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8",
-      "numberOfRooms": 3
+      "numberOfRooms": 3,
+      "url": "https://www.nishahomestay.com/",
+      "currenciesAccepted": "INR",
+      "paymentAccepted": "Cash, UPI",
+      "logo": "https://www.nishahomestay.com/images/nisha-logo-small.webp",
+      "checkinTime": "12:00",
+      "checkoutTime": "11:00"
     },
     {
       "@type": "WebSite",
       "@id": "https://www.nishahomestay.com/#website",
       "url": "https://www.nishahomestay.com/",
       "name": "Nisha Home Stay",
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://www.nishahomestay.com/#business"
+      }
     },
     {
       "@type": "BlogPosting",
@@ -101,7 +134,10 @@
         "family accommodation near Isha",
         "group stay Adiyogi",
         "Semmedu family rooms"
-      ]
+      ],
+      "isPartOf": {
+        "@id": "https://www.nishahomestay.com/#website"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -128,9 +164,10 @@
       ]
     }
   ]
-}</script>
+}
+</script>
 </head>
-<body><a class="skip-link" href="#main">Skip to content</a>
+<body><a class="skip-link" href="#main" data-i18n="skip_content">Skip to content</a>
 <header class="header" id="header">
 <div class="container nav-container">
 <a class="logo" href="../../"><img alt="Nisha Home Stay Logo" class="brand-emblem" height="54" src="../../images/nisha-logo-small.webp" width="54"/><span class="logo-text"><strong>NISHA HOME STAY</strong><small>STAY · RELAX · RECONNECT</small></span></a>
@@ -138,7 +175,7 @@
 <a href="../../" data-i18n="nav_home">Home</a>
 <a href="../../rooms/" data-i18n="nav_rooms">Rooms</a>
 <a href="../../homestay-near-isha-yoga-center/" data-i18n="nav_near_isha">Near Isha</a>
-<a href="../../rooms-near-adiyogi/" data-i18n="nav_near_adiyogi">Near Adiyogi</a>
+<a href="../../rooms-near-adiyogi/" data-i18n="nav_near_adiyogi" data-i18n="sub_near_adiyogi">Near Adiyogi</a>
 <a class="nav-sublink" href="../../blog/" style="color:#efc777;" data-i18n="nav_blog">Blog</a>
 <a href="../../location/" data-i18n="nav_location">Location</a>
 <a href="../../#pricing" data-i18n="nav_pricing">Pricing</a>
@@ -155,6 +192,7 @@
 <li role="presentation"><button type="button" class="lang-option active" role="option" aria-selected="true" data-lang="en">English</button></li>
 <li role="presentation"><button type="button" class="lang-option" role="option" aria-selected="false" data-lang="ta">தமிழ்</button></li>
 <li role="presentation"><button type="button" class="lang-option" role="option" aria-selected="false" data-lang="hi">हिन्दी</button></li>
+<li role="presentation"><button type="button" class="lang-option" role="option" aria-selected="false" data-lang="ml">മലയാളം</button></li>
 </ul>
 </div>
 </nav>
@@ -165,14 +203,14 @@
 </header>
 <main id="main">
 <section class="page-hero">
-<img alt="Family accommodation near Isha Yoga Center Coimbatore" class="hero-image" fetchpriority="high" src="../../images/hero-banner.webp"/>
+<img alt="Family accommodation near Isha Yoga Center Coimbatore" class="hero-image" fetchpriority="high" src="../../images/hero-banner.webp" height="941" width="1672"/>
 <div class="container hero-content">
-<div class="breadcrumbs">
+<div class="breadcrumbs" data-i18n="sp_559_html">
 <a href="../../">Home</a> <span>/</span> <a href="../">Blog</a> <span>/</span> <span>Family Stay Near Isha</span>
 </div>
-<span class="section-label" style="color: #edbd65;">FAMILY TRAVEL GUIDE</span>
-<h1>Family Accommodation Near Isha Yoga Center – What to Look For</h1>
-<div class="blog-article-meta">
+<span class="section-label" style="color: #edbd65;" data-i18n="sp_560">FAMILY TRAVEL GUIDE</span>
+<h1 data-i18n="sp_561">Family Accommodation Near Isha Yoga Center – What to Look For</h1>
+<div class="blog-article-meta" data-i18n="sp_384_html">
 <span>By Nisha Home Stay Editorial Team</span>
 <span>·</span>
 <span>Published: November 2026</span>
@@ -187,122 +225,122 @@
 <div class="blog-article-wrapper">
 
 <div class="blog-hero-image">
-<img alt="Spacious furnished living room for families at Nisha Home Stay" loading="lazy" src="../../images/nisha-living-room.webp"/>
+<img alt="Spacious furnished living room for families at Nisha Home Stay" loading="lazy" src="../../images/nisha-living-room.webp" height="1600" width="1200"/>
 </div>
 
 <div class="blog-toc">
-<h4>Table of Contents</h4>
+<h4 data-i18n="sp_385">Table of Contents</h4>
 <ul>
-<li><a href="#family-challenges">The Unique Challenges of Family Travel to Isha</a></li>
-<li><a href="#capacity-needs">Why Standard Hotel Rooms Fail Families</a></li>
-<li><a href="#one-bhk-advantage">The 1BHK Homestay Advantage: Space, Privacy &amp; Unity</a></li>
-<li><a href="#kitchen-elders">Kitchen Access: Catering to Elders and Children</a></li>
-<li><a href="#attached-bathrooms">Bathroom Hygiene and Hot Water Requirements</a></li>
-<li><a href="#pricing-occupancy">Transparent Pricing by Number of Guests</a></li>
-<li><a href="#location-safety">Quiet Village Safety in Semmedu (~1.8 km to Isha)</a></li>
+<li data-i18n="sp_562_html"><a href="#family-challenges">The Unique Challenges of Family Travel to Isha</a></li>
+<li data-i18n="sp_563_html"><a href="#capacity-needs">Why Standard Hotel Rooms Fail Families</a></li>
+<li data-i18n="sp_564_html"><a href="#one-bhk-advantage">The 1BHK Homestay Advantage: Space, Privacy &amp; Unity</a></li>
+<li data-i18n="sp_565_html"><a href="#kitchen-elders">Kitchen Access: Catering to Elders and Children</a></li>
+<li data-i18n="sp_566_html"><a href="#attached-bathrooms">Bathroom Hygiene and Hot Water Requirements</a></li>
+<li data-i18n="sp_567_html"><a href="#pricing-occupancy">Transparent Pricing by Number of Guests</a></li>
+<li data-i18n="sp_568_html"><a href="#location-safety">Quiet Village Safety in Semmedu (~1.8 km to Isha)</a></li>
 </ul>
 </div>
 
 <div class="blog-body">
-<h2 id="family-challenges">The Unique Challenges of Family Travel to Isha</h2>
-<p>Visiting Isha Yoga Center with family is a deeply rewarding spiritual journey. Whether you are bringing elderly parents for darshan at the Dhyanalinga and Linga Bhairavi temples, or traveling with children to witness the evening Divya Darshanam at Adiyogi, family travel involves practical logistics that solo travelers never have to think about.</p>
+<h2 id="family-challenges" data-i18n="sp_569">The Unique Challenges of Family Travel to Isha</h2>
+<p data-i18n="sp_570">Visiting Isha Yoga Center with family is a deeply rewarding spiritual journey. Whether you are bringing elderly parents for darshan at the Dhyanalinga and Linga Bhairavi temples, or traveling with children to witness the evening Divya Darshanam at Adiyogi, family travel involves practical logistics that solo travelers never have to think about.</p>
 
-<p>Elderly family members require peaceful rest without loud street noise, comfortable beds, clean western sanitary fittings, and hot water at all times. Families with children require space to unpack, a refrigerator for milk and snacks, and flexible meal routines. Finding the right <strong><a href="../../homestay-near-isha-yoga-center/">homestay near Isha Yoga Center</a></strong> that caters to these multigenerational needs is essential.</p>
+<p data-i18n="sp_571_html">Elderly family members require peaceful rest without loud street noise, comfortable beds, clean western sanitary fittings, and hot water at all times. Families with children require space to unpack, a refrigerator for milk and snacks, and flexible meal routines. Finding the right <strong><a href="../../homestay-near-isha-yoga-center/">homestay near Isha Yoga Center</a></strong> that caters to these multigenerational needs is essential.</p>
 
-<h2 id="capacity-needs">Why Standard Hotel Rooms Fail Families</h2>
-<p>Most commercial hotels in Coimbatore city or along the highway offer small, single-room formats designed strictly for 2 adults. When traveling with 3 to 7 family members, you are typically forced to:</p>
+<h2 id="capacity-needs" data-i18n="sp_572">Why Standard Hotel Rooms Fail Families</h2>
+<p data-i18n="sp_573">Most commercial hotels in Coimbatore city or along the highway offer small, single-room formats designed strictly for 2 adults. When traveling with 3 to 7 family members, you are typically forced to:</p>
 <ul>
-<li><strong>Book 2 or 3 Separate Hotel Rooms:</strong> Splitting the family across different corridors or floors, which causes anxiety for elderly parents.</li>
-<li><strong>Multiply Your Accommodation Budget:</strong> Paying ₹3,000–₹5,000 per room per night, resulting in daily accommodation costs exceeding ₹10,000.</li>
-<li><strong>Deal with Extra-Bed Surcharges:</strong> Many hotels charge exorbitant fees for an uncomfortable rollaway floor cot.</li>
+<li data-i18n="sp_574_html"><strong>Book 2 or 3 Separate Hotel Rooms:</strong> Splitting the family across different corridors or floors, which causes anxiety for elderly parents.</li>
+<li data-i18n="sp_575_html"><strong>Multiply Your Accommodation Budget:</strong> Paying ₹3,000–₹5,000 per room per night, resulting in daily accommodation costs exceeding ₹10,000.</li>
+<li data-i18n="sp_576_html"><strong>Deal with Extra-Bed Surcharges:</strong> Many hotels charge exorbitant fees for an uncomfortable rollaway floor cot.</li>
 </ul>
 
-<h2 id="one-bhk-advantage">The 1BHK Homestay Advantage: Space, Privacy &amp; Unity</h2>
-<p>An independent <strong>1BHK homestay unit</strong> solves these problems entirely. At <strong><a href="../../">Nisha Home Stay</a></strong> in Semmedu, each of our three units is designed as a complete self-contained apartment featuring:</p>
+<h2 id="one-bhk-advantage" data-i18n="sp_577">The 1BHK Homestay Advantage: Space, Privacy &amp; Unity</h2>
+<p data-i18n="sp_578_html">An independent <strong>1BHK homestay unit</strong> solves these problems entirely. At <strong><a href="../../">Nisha Home Stay</a></strong> in Semmedu, each of our three units is designed as a complete self-contained apartment featuring:</p>
 <ol>
-<li><strong>Private Master Bedroom:</strong> Furnished with comfortable double bedding, wardrobes, and optional Air Conditioning.</li>
-<li><strong>Spacious Living Hall:</strong> Equipped with seating, fans, and ample floor space with quality extra mattresses where family members can sleep and relax together.</li>
-<li><strong>Generous Capacity:</strong> A single 1BHK unit comfortably accommodates up to <strong>7 guests</strong>, keeping the entire family together under one roof.</li>
+<li data-i18n="sp_579_html"><strong>Private Master Bedroom:</strong> Furnished with comfortable double bedding, wardrobes, and optional Air Conditioning.</li>
+<li data-i18n="sp_580_html"><strong>Spacious Living Hall:</strong> Equipped with seating, fans, and ample floor space with quality extra mattresses where family members can sleep and relax together.</li>
+<li data-i18n="sp_581_html"><strong>Generous Capacity:</strong> A single 1BHK unit comfortably accommodates up to <strong>7 guests</strong>, keeping the entire family together under one roof.</li>
 </ol>
 
-<h2 id="kitchen-elders">Kitchen Access: Catering to Elders and Children</h2>
-<p>One of the biggest concerns for visiting families is dietary requirements. Many elders require simple, non-spicy, sattvic meals or specific herbal teas at set hours. Children frequently need warm milk in the morning and before bed.</p>
+<h2 id="kitchen-elders" data-i18n="sp_582">Kitchen Access: Catering to Elders and Children</h2>
+<p data-i18n="sp_583">One of the biggest concerns for visiting families is dietary requirements. Many elders require simple, non-spicy, sattvic meals or specific herbal teas at set hours. Children frequently need warm milk in the morning and before bed.</p>
 
-<p>Having a dedicated refrigerator and kitchen space allows you to store fresh fruits, prepare infant food, and boil milk without depending on hotel room service. Furthermore, Nisha Home Stay assists with authentic South Indian home-cooked vegetarian meals prepared locally upon advance request.</p>
+<p data-i18n="sp_584">Having a dedicated refrigerator and kitchen space allows you to store fresh fruits, prepare infant food, and boil milk without depending on hotel room service. Furthermore, Nisha Home Stay assists with authentic South Indian home-cooked vegetarian meals prepared locally upon advance request.</p>
 
-<h2 id="attached-bathrooms">Bathroom Hygiene and Hot Water Requirements</h2>
-<p>For family groups, bathroom cleanliness is paramount. Each 1BHK unit at Nisha Home Stay features a dedicated, private attached bathroom equipped with modern sanitary fittings and an instant electric geyser. Whether taking an early bath at 5:00 AM before temple departure or washing off after a long afternoon in the sun, hot water is immediately available.</p>
+<h2 id="attached-bathrooms" data-i18n="sp_585">Bathroom Hygiene and Hot Water Requirements</h2>
+<p data-i18n="sp_586">For family groups, bathroom cleanliness is paramount. Each 1BHK unit at Nisha Home Stay features a dedicated, private attached bathroom equipped with modern sanitary fittings and an instant electric geyser. Whether taking an early bath at 5:00 AM before temple departure or washing off after a long afternoon in the sun, hot water is immediately available.</p>
 
-<h2 id="pricing-occupancy">Transparent Pricing by Number of Guests</h2>
-<p>Rather than charging punitive rates for family groups, Nisha Home Stay operates on a transparent, occupancy-based tariff structure per 24-hour stay:</p>
+<h2 id="pricing-occupancy" data-i18n="sp_587">Transparent Pricing by Number of Guests</h2>
+<p data-i18n="sp_588">Rather than charging punitive rates for family groups, Nisha Home Stay operates on a transparent, occupancy-based tariff structure per 24-hour stay:</p>
 
 <table class="info-table">
 <thead>
 <tr>
-<th>Occupancy Level</th>
-<th>Daily Rate (24-hr Stay)</th>
-<th>Cost per Person</th>
-<th>Unit Layout</th>
+<th data-i18n="sp_589">Occupancy Level</th>
+<th data-i18n="sp_590">Daily Rate (24-hr Stay)</th>
+<th data-i18n="sp_591">Cost per Person</th>
+<th data-i18n="sp_592">Unit Layout</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>1 Guest</strong></td>
+<td data-i18n="price_guest_1" data-i18n-html="true"><strong>1 Guest</strong></td>
 <td>₹1,500</td>
 <td>₹1,500</td>
-<td>Full private 1BHK unit</td>
+<td data-i18n="sp_593">Full private 1BHK unit</td>
 </tr>
 <tr>
-<td><strong>2 Guests</strong></td>
+<td data-i18n="price_guest_2" data-i18n-html="true"><strong>2 Guests</strong></td>
 <td>₹2,000</td>
 <td>₹1,000</td>
-<td>Full private 1BHK unit</td>
+<td data-i18n="sp_593">Full private 1BHK unit</td>
 </tr>
 <tr>
-<td><strong>3 Guests</strong></td>
+<td data-i18n="price_guest_3" data-i18n-html="true"><strong>3 Guests</strong></td>
 <td>₹2,500</td>
 <td>₹833</td>
-<td>Full private 1BHK unit</td>
+<td data-i18n="sp_593">Full private 1BHK unit</td>
 </tr>
 <tr>
-<td><strong>4–5 Guests</strong></td>
+<td data-i18n="price_guest_4_5" data-i18n-html="true"><strong>4–5 Guests</strong></td>
 <td>₹3,000</td>
 <td>₹600 – ₹750</td>
-<td>Full private 1BHK unit</td>
+<td data-i18n="sp_593">Full private 1BHK unit</td>
 </tr>
 <tr>
-<td><strong>6–7 Guests</strong></td>
+<td data-i18n="price_guest_6_7" data-i18n-html="true"><strong>6–7 Guests</strong></td>
 <td>₹3,500</td>
 <td><strong>₹500 – ₹583</strong></td>
-<td>Full private 1BHK unit</td>
+<td data-i18n="sp_593">Full private 1BHK unit</td>
 </tr>
 </tbody>
 </table>
 
-<p>For a family of 6 people, staying in a private 1BHK costs just ₹3,500 per day—less than the price of a single luxury hotel room in the city. Check our <a href="../../rooms/">complete room details and gallery</a>.</p>
+<p data-i18n="sp_594_html">For a family of 6 people, staying in a private 1BHK costs just ₹3,500 per day—less than the price of a single luxury hotel room in the city. Check our <a href="../../rooms/">complete room details and gallery</a>.</p>
 
-<h2 id="location-safety">Quiet Village Safety in Semmedu (~1.8 km to Isha)</h2>
-<p>Nisha Home Stay is located at 330/1, NGR Street in Semmedu, a quiet and secure residential village situated along the direct approach road. We are located approximately <strong>1.8 km from Isha Yoga Center (8 minutes driving)</strong>, <strong>2.2 km from Adiyogi Shiva Statue (10 minutes driving)</strong>, and <strong>5 km from Velliangiri Foothills</strong>. There is safe, dedicated vehicle parking for family cars and tempo travelers.</p>
+<h2 id="location-safety" data-i18n="sp_595">Quiet Village Safety in Semmedu (~1.8 km to Isha)</h2>
+<p data-i18n="sp_596_html">Nisha Home Stay is located at 330/1, NGR Street in Semmedu, a quiet and secure residential village situated along the direct approach road. We are located approximately <strong>1.8 km from Isha Yoga Center (8 minutes driving)</strong>, <strong>2.2 km from Adiyogi Shiva Statue (10 minutes driving)</strong>, and <strong>5 km from Velliangiri Foothills</strong>. There is safe, dedicated vehicle parking for family cars and tempo travelers.</p>
 </div>
 
 <!-- Author Box -->
 <div class="blog-author-card">
 <div class="blog-author-avatar">N</div>
 <div class="blog-author-info">
-<h4>Nisha Home Stay Editorial Team</h4>
-<p>Local hospitality guides based in Semmedu, Coimbatore. We provide authentic, verified travel and accommodation advice for pilgrims visiting Isha Yoga Center, Adiyogi Shiva Statue, and Velliangiri Foothills.</p>
+<h4 data-i18n="sp_447">Nisha Home Stay Editorial Team</h4>
+<p data-i18n="sp_448">Local hospitality guides based in Semmedu, Coimbatore. We provide authentic, verified travel and accommodation advice for pilgrims visiting Isha Yoga Center, Adiyogi Shiva Statue, and Velliangiri Foothills.</p>
 </div>
 </div>
 
 <!-- Direct Booking CTA Box -->
 <div class="blog-cta-banner" id="booking">
-<span class="section-label" style="color: #edbd65;">TRAVELING WITH FAMILY?</span>
-<h3>Book a Private 1BHK Family Unit in Semmedu</h3>
-<p>Keep your entire family together in a clean, furnished 1BHK unit with private attached bathroom and kitchen access, just 8 minutes (~1.8 km) from Isha. Tariffs from ₹1,500/day.</p>
+<span class="section-label" style="color: #edbd65;" data-i18n="sp_597">TRAVELING WITH FAMILY?</span>
+<h3 data-i18n="sp_598">Book a Private 1BHK Family Unit in Semmedu</h3>
+<p data-i18n="sp_599">Keep your entire family together in a clean, furnished 1BHK unit with private attached bathroom and kitchen access, just 8 minutes (~1.8 km) from Isha. Tariffs from ₹1,500/day.</p>
 <div class="blog-cta-actions">
-<a class="btn btn-primary" href="tel:+916381397636" data-track="blog_article_call">Call +91 63813 97636</a>
-<a class="btn btn-light" href="https://wa.me/916381397636?text=Hello%20Nisha%20Home%20Stay%2C%20we%20are%20traveling%20with%20family%20and%20would%20like%20to%20enquire%20about%20a%201BHK%20unit." rel="noopener noreferrer" target="_blank" data-track="blog_article_whatsapp">Chat on WhatsApp →</a>
-<a class="btn btn-outline" href="../../rooms/" style="color:#ffffff; border-color:rgba(255,255,255,0.4);">View Family Room Layout</a>
+<a class="btn btn-primary" href="tel:+916381397636" data-track="blog_article_call" data-i18n="about_btn_call">Call +91 63813 97636</a>
+<a class="btn btn-light" href="https://wa.me/916381397636?text=Hello%20Nisha%20Home%20Stay%2C%20we%20are%20traveling%20with%20family%20and%20would%20like%20to%20enquire%20about%20a%201BHK%20unit." rel="noopener noreferrer" target="_blank" data-track="blog_article_whatsapp" data-i18n="sp_378">Chat on WhatsApp →</a>
+<a class="btn btn-outline" href="../../rooms/" style="color:#ffffff; border-color:rgba(255,255,255,0.4);" data-i18n="sp_600">View Family Room Layout</a>
 </div>
 </div>
 
@@ -315,30 +353,30 @@
 <div class="container footer-grid">
 <div class="footer-brand">
 <a class="logo logo-footer" href="../../"><img alt="Nisha Home Stay Logo" class="brand-emblem" height="54" src="../../images/nisha-logo-small.webp" width="54"/><span class="logo-text"><strong>NISHA HOME STAY</strong><small>STAY · RELAX · RECONNECT</small></span></a>
-<p>Comfortable fully furnished Three 1BHK units with AC and Non-AC rooms in Semmedu, approximately 1.8 km from Isha Yoga Center and 2.2 km from Adiyogi.</p>
+<p data-i18n="sp_379">Comfortable fully furnished Three 1BHK units with AC and Non-AC rooms in Semmedu, approximately 1.8 km from Isha Yoga Center and 2.2 km from Adiyogi.</p>
 </div>
 <div class="footer-column">
-<h4>Explore</h4>
-<a href="../../rooms/">Rooms &amp; Rates</a>
-<a href="../../homestay-near-isha-yoga-center/">Near Isha Yoga Center</a>
-<a href="../../budget-stay-isha/">Budget Stay Near Isha</a>
-<a href="../../rooms-near-adiyogi/">Near Adiyogi</a>
-<a href="../../blog/">Travel Blog &amp; Guides</a>
-<a href="../../location/">Location &amp; Directions</a>
+<h4 data-i18n="footer_sub_explore">Explore</h4>
+<a href="../../rooms/" data-i18n="sub_rooms_rates">Rooms &amp; Rates</a>
+<a href="../../homestay-near-isha-yoga-center/" data-i18n="sub_near_isha">Near Isha Yoga Center</a>
+<a href="../../budget-stay-isha/" data-i18n="sub_budget_isha">Budget Stay Near Isha</a>
+<a href="../../rooms-near-adiyogi/" data-i18n="sub_near_adiyogi">Near Adiyogi</a>
+<a href="../../blog/" data-i18n="sub_blog_guides">Travel Blog &amp; Guides</a>
+<a href="../../location/" data-i18n="sub_loc_dir">Location &amp; Directions</a>
 </div>
 <div class="footer-column">
-<h4>Nearby Attractions</h4>
+<h4 data-i18n="sp_380">Nearby Attractions</h4>
 <a href="https://maps.app.goo.gl/ekVWqvEzYhHTfuY78" rel="noopener noreferrer" target="_blank">Isha Yoga Center (1.8 km)</a>
 <a href="https://maps.app.goo.gl/FvzeuENUoS5MA2Un6" rel="noopener noreferrer" target="_blank">Adiyogi Shiva (2.2 km)</a>
 <a href="https://www.google.com/maps/search/?api=1&amp;query=Velliangiri+Hills+Trekking+Starting+Point+Coimbatore" rel="noopener noreferrer" target="_blank">Velliangiri Hills (5 km)</a>
 <a href="../../#amenities">Property Amenities</a>
 </div>
 <div class="footer-column">
-<h4>Direct Booking</h4>
+<h4 data-i18n="footer_sub_booking">Direct Booking</h4>
 <a href="tel:+916381397636" style="color: #edbd65; font-weight: 700;">+91 63813 97636 (Call)</a>
-<a href="https://wa.me/916381397636" rel="noopener noreferrer" target="_blank">WhatsApp Chat</a>
-<span>330/1, NGR Street, Semmedu</span>
-<span>Coimbatore, Tamil Nadu 641114</span>
+<a href="https://wa.me/916381397636" rel="noopener noreferrer" target="_blank" data-i18n="sub_wa_chat">WhatsApp Chat</a>
+<span data-i18n="addr_line1">330/1, NGR Street, Semmedu</span>
+<span data-i18n="addr_line2">Coimbatore, Tamil Nadu 641114</span>
 </div>
 </div>
 <div class="container">
@@ -351,10 +389,10 @@
 <line x1="12" y1="17" x2="12" y2="21"></line>
 </svg>
 </div>
-<span class="dev-card-credit-label">Website Designed &amp; Developed By</span>
+<span class="dev-card-credit-label"><span data-i18n="footer_dev_title">Website Designed &amp; Developed By</span></span>
 </div>
 <div class="dev-card-brand">DRAFT &amp; DEPLOY</div>
-<p class="dev-card-tagline">Creative Websites. Digital Growth.</p>
+<p class="dev-card-tagline" data-i18n="footer_dev_tagline">Creative Websites. Digital Growth.</p>
 <div class="dev-card-actions">
 <a aria-label="Call Draft and Deploy at 9080632021" class="dev-card-call" href="tel:+919080632021">
 <svg aria-hidden="true" class="dev-btn-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
@@ -372,9 +410,9 @@
 <span>Semmedu · Coimbatore · Tamil Nadu 641114</span>
 </div>
 </footer>
-<a aria-label="Chat with Nisha Home Stay on WhatsApp" class="whatsapp-float" href="https://wa.me/916381397636?text=Hello%20Nisha%20Home%20Stay%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay." rel="noopener noreferrer" target="_blank">
+<a aria-label="Chat with Nisha Home Stay on WhatsApp" data-i18n-aria="wa_float_aria" class="whatsapp-float" href="https://wa.me/916381397636?text=Hello%20Nisha%20Home%20Stay%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay." rel="noopener noreferrer" target="_blank">
 <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 2.5A10.5 10.5 0 1 1 10 24.6l-.5-.3-3.1.8.9-3-.3-.5A10.5 10.5 0 0 1 16 5.5zm-4.2 5c-.4 0-.8.1-1 .5-.5.5-1 1.2-1 2.3 0 2.9 3.4 6.7 6.9 7.8 2.1.7 3.5.3 4.2-.7.3-.5.5-1.5.3-1.8l-2.7-1.3c-.3-.1-.5 0-.7.3l-1 1.2c-.2.2-.4.2-.7.1-1.6-.7-2.8-1.8-3.7-3.3-.2-.3-.1-.5.1-.7l.8-1c.1-.2.2-.4.1-.7l-1.2-2.6z" fill="currentColor"></path></svg>
-<span>Chat with us</span>
+<span data-i18n="wa_float_text">Chat with us</span>
 </a>
 <script src="../../translations.js"></script>
 <script defer="" src="../../script.js"></script>

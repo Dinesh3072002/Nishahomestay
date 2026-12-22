@@ -4,6 +4,29 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="#18221d" name="theme-color"/>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DC5HGC9RF1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.gtag = gtag;
+  (function(){
+    try {
+      var u = new URL(window.location.href);
+      var changed = false;
+      ['name','phone','mobile','tel','email','mail','message','msg','text','whatsapp'].forEach(function(k){
+        if (u.searchParams.has(k)) { u.searchParams.delete(k); changed = true; }
+      });
+      if (changed && window.history && window.history.replaceState) {
+        window.history.replaceState(null, '', u.pathname + u.search + u.hash);
+      }
+    } catch (e) {}
+  })();
+  gtag('js', new Date());
+  gtag('config', 'G-DC5HGC9RF1', {
+    page_referrer: document.referrer ? document.referrer.split('?')[0] : ''
+  });
+</script>
 <title>AC &amp; Non-AC Rooms with Attached Bathrooms | Nisha Home Stay</title>
 <meta content="Explore furnished AC and Non-AC 1BHK rooms at Nisha Home Stay, Semmedu. Attached bathrooms, Wi-Fi, kitchen access &amp; space for up to 7 guests. Call +91 63813 97636." name="description"/>
 <meta content="Nisha Home Stay" name="author"/>
@@ -33,9 +56,10 @@
 <meta content="https://www.nishahomestay.com/images/hero.webp" name="twitter:image"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans+Devanagari:wght@400;500;600;700&amp;family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
 <link href="../style.css" rel="stylesheet"/>
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -50,7 +74,7 @@
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "330/1, NGR Street",
-        "addressLocality": "Semmedu",
+        "addressLocality": "Semmedu, Coimbatore",
         "addressRegion": "Tamil Nadu",
         "postalCode": "641114",
         "addressCountry": "IN"
@@ -61,6 +85,20 @@
         "@type": "GeoCoordinates",
         "latitude": 10.9548572,
         "longitude": 76.7594586
+      },
+      "image": "https://www.nishahomestay.com/images/hero.webp",
+      "logo": "https://www.nishahomestay.com/images/nisha-logo-small.webp",
+      "checkinTime": "12:00",
+      "checkoutTime": "11:00"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.nishahomestay.com/#website",
+      "url": "https://www.nishahomestay.com/",
+      "name": "Nisha Home Stay",
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://www.nishahomestay.com/#business"
       }
     },
     {
@@ -68,9 +106,17 @@
       "@id": "https://www.nishahomestay.com/rooms/#webpage",
       "url": "https://www.nishahomestay.com/rooms/",
       "name": "AC & Non-AC Rooms with Attached Bathrooms | Nisha Home Stay",
-      "about": "https://www.nishahomestay.com/#business",
+      "about": {
+        "@id": "https://www.nishahomestay.com/#business"
+      },
       "description": "Complete specifications, inventory, and transparent pricing for our three furnished 1BHK AC and Non-AC units with attached bathrooms in Semmedu.",
-      "mainEntity": "https://www.nishahomestay.com/#business"
+      "mainEntity": {
+        "@id": "https://www.nishahomestay.com/#business"
+      },
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.nishahomestay.com/#website"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -129,9 +175,10 @@
       ]
     }
   ]
-}</script>
+}
+</script>
 </head>
-<body><a class="skip-link" href="#main">Skip to content</a>
+<body><a class="skip-link" href="#main" data-i18n="skip_content">Skip to content</a>
 <header class="header" id="header">
 <div class="container nav-container">
 <a class="logo" href="../"><img alt="Nisha Home Stay Logo" class="brand-emblem" height="54" src="../images/nisha-logo-small.webp" width="54"/><span class="logo-text"><strong>NISHA HOME STAY</strong><small>STAY · RELAX · RECONNECT</small></span></a>
@@ -139,9 +186,10 @@
 <a href="../" data-i18n="nav_home">Home</a>
 <a class="nav-sublink" href="../rooms/" style="color:#efc777;" data-i18n="nav_rooms">Rooms</a>
 <a href="../homestay-near-isha-yoga-center/" data-i18n="nav_near_isha">Near Isha</a>
-<a href="../rooms-near-adiyogi/" data-i18n="nav_near_adiyogi">Near Adiyogi</a>
+<a href="../rooms-near-adiyogi/" data-i18n="nav_near_adiyogi" data-i18n="sub_near_adiyogi">Near Adiyogi</a>
 <a href="../blog/" data-i18n="nav_blog">Blog</a>
 <a href="../location/" data-i18n="nav_location">Location</a>
+<a href="#pricing" data-i18n="nav_pricing">Pricing</a>
 <a class="nav-call" href="tel:+916381397636" data-track="header_call" data-i18n="nav_call"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg> Call Now</a>
 <a class="nav-whatsapp" href="#booking" data-i18n="nav_book">Book / Enquire <span>→</span></a>
 <div class="lang-selector" id="langSelector">
@@ -155,6 +203,7 @@
 <li role="presentation"><button type="button" class="lang-option active" role="option" aria-selected="true" data-lang="en">English</button></li>
 <li role="presentation"><button type="button" class="lang-option" role="option" aria-selected="false" data-lang="ta">தமிழ்</button></li>
 <li role="presentation"><button type="button" class="lang-option" role="option" aria-selected="false" data-lang="hi">हिन्दी</button></li>
+<li role="presentation"><button type="button" class="lang-option" role="option" aria-selected="false" data-lang="ml">മലയാളം</button></li>
 </ul>
 </div>
 </nav>
@@ -165,20 +214,20 @@
 </header>
 <main id="main">
 <section class="page-hero">
-<img alt="Furnished bedrooms and rooms at Nisha Home Stay" class="hero-image" fetchpriority="high" src="../images/hero-banner.webp"/>
+<img alt="Furnished bedrooms and rooms at Nisha Home Stay" class="hero-image" fetchpriority="high" src="../images/hero-banner.webp" height="941" width="1672"/>
 <div class="container hero-content">
-<div class="breadcrumbs">
+<div class="breadcrumbs" data-i18n="sp_001_html">
 <a href="../">Home</a> <span>/</span> <span>Rooms &amp; Accommodation</span>
 </div>
-<span class="section-label" style="color: #edbd65;">THREE FURNISHED 1BHK UNITS WITH ATTACHED BATHROOMS</span>
+<span class="section-label" style="color: #edbd65;" data-i18n="sp_002">THREE FURNISHED 1BHK UNITS WITH ATTACHED BATHROOMS</span>
 <h1 data-i18n="rooms_page_h1">Furnished AC &amp; Non-AC Rooms <em>With Private Attached Bathrooms</em></h1>
-<p class="lead">Experience true home comfort at Nisha Home Stay in Semmedu. We offer three independent, fully furnished 1BHK units equipped with AC and Non-AC room choices, private attached bathrooms with geyser, Wi-Fi, and kitchen utilities for 1 to 7 guests.</p>
+<p class="lead" data-i18n="rooms_page_lead">Experience true home comfort at Nisha Home Stay in Semmedu. We offer three independent, fully furnished 1BHK units equipped with AC and Non-AC room choices, private attached bathrooms with geyser, Wi-Fi, and kitchen utilities for 1 to 7 guests.</p>
 <div class="hero-actions">
-<a class="btn btn-primary" href="tel:+916381397636" data-track="hero_call">
+<a class="btn btn-primary" href="tel:+916381397636" data-track="hero_call" data-i18n="hero_call">
 <svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
 Call Now
 </a>
-<a class="btn btn-light" href="#booking" data-track="hero_whatsapp">WhatsApp <span>→</span></a>
+<a class="btn btn-light" href="#booking" data-track="hero_whatsapp" data-i18n="sp_003_html">WhatsApp <span>→</span></a>
 </div>
 </div>
 </section>
@@ -186,94 +235,94 @@ Call Now
 <section class="section">
 <div class="container">
 <div class="section-heading centered">
-<span class="section-label">DETAILED SPECIFICATIONS</span>
-<h2>Everything You Need to Know About Our Rooms</h2>
-<p>Each unit is designed as a standalone 1BHK home containing a master bedroom, living hall, private attached bathroom, and kitchen space.</p>
+<span class="section-label" data-i18n="sp_004">DETAILED SPECIFICATIONS</span>
+<h2 data-i18n="sp_005">Everything You Need to Know About Our Rooms</h2>
+<p data-i18n="sp_006">Each unit is designed as a standalone 1BHK home containing a master bedroom, living hall, private attached bathroom, and kitchen space.</p>
 </div>
 
 <div class="spec-grid">
 <div class="spec-card">
-<h3>1. Bedroom &amp; Bedding</h3>
-<p>Private master bedroom equipped with comfortable double beds, fresh sanitized linens, pillows, and blankets. Quiet setting ensures deep, restful sleep.</p>
+<h3 data-i18n="sp_007">1. Bedroom &amp; Bedding</h3>
+<p data-i18n="sp_008">Private master bedroom equipped with comfortable double beds, fresh sanitized linens, pillows, and blankets. Quiet setting ensures deep, restful sleep.</p>
 <ul class="spec-list">
-<li>Double bed with comfortable mattress</li>
-<li>Ceiling fan &amp; optional split AC</li>
-<li>Wardrobe &amp; storage space</li>
-<li>Extra bedding available for up to 7 guests</li>
+<li data-i18n="sp_009">Double bed with comfortable mattress</li>
+<li data-i18n="sp_010">Ceiling fan &amp; optional split AC</li>
+<li data-i18n="sp_011">Wardrobe &amp; storage space</li>
+<li data-i18n="sp_012">Extra bedding available for up to 7 guests</li>
 </ul>
 </div>
 
 <div class="spec-card">
-<h3>2. Private Attached Bathroom</h3>
-<p>Hygiene is our highest priority. Every unit includes a sparkling clean private bathroom connected directly to your accommodation.</p>
+<h3 data-i18n="sp_013">2. Private Attached Bathroom</h3>
+<p data-i18n="sp_014">Hygiene is our highest priority. Every unit includes a sparkling clean private bathroom connected directly to your accommodation.</p>
 <ul class="spec-list">
-<li>Instant hot water geyser</li>
-<li>Modern sanitary ware &amp; western toilet</li>
-<li>24/7 running water</li>
-<li>Well-ventilated &amp; regularly sanitized</li>
+<li data-i18n="sp_015">Instant hot water geyser</li>
+<li data-i18n="sp_016">Modern sanitary ware &amp; western toilet</li>
+<li data-i18n="sp_017">24/7 running water</li>
+<li data-i18n="sp_018">Well-ventilated &amp; regularly sanitized</li>
 </ul>
 </div>
 
 <div class="spec-card">
-<h3>3. Living Hall &amp; Kitchen Utilities</h3>
-<p>Enjoy a spacious hall where your family can sit together, plus a kitchen equipped for everyday conveniences.</p>
+<h3 data-i18n="sp_019">3. Living Hall &amp; Kitchen Utilities</h3>
+<p data-i18n="sp_020">Enjoy a spacious hall where your family can sit together, plus a kitchen equipped for everyday conveniences.</p>
 <ul class="spec-list">
-<li>Spacious seating area</li>
-<li>Refrigerator to store essentials</li>
-<li>Tea/coffee making &amp; light cooking setup</li>
-<li>High-speed Wi-Fi access throughout</li>
+<li data-i18n="sp_021">Spacious seating area</li>
+<li data-i18n="sp_022">Refrigerator to store essentials</li>
+<li data-i18n="sp_023">Tea/coffee making &amp; light cooking setup</li>
+<li data-i18n="sp_024">High-speed Wi-Fi access throughout</li>
 </ul>
 </div>
 </div>
 
 <div class="section-heading centered" style="margin-top: 50px;">
-<span class="section-label">COMPARE OPTIONS</span>
-<h2>AC vs. Non-AC Room Comparison</h2>
+<span class="section-label" data-i18n="sp_025">COMPARE OPTIONS</span>
+<h2 data-i18n="sp_026">AC vs. Non-AC Room Comparison</h2>
 </div>
 
 <table class="info-table">
 <thead>
 <tr>
-<th>Feature / Comfort</th>
-<th>Furnished 1BHK (AC Unit)</th>
-<th>Furnished 1BHK (Non-AC Unit)</th>
+<th data-i18n="sp_027">Feature / Comfort</th>
+<th data-i18n="sp_028">Furnished 1BHK (AC Unit)</th>
+<th data-i18n="sp_029">Furnished 1BHK (Non-AC Unit)</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Air Conditioning</strong></td>
-<td>Included (High-efficiency split AC)</td>
-<td>Ceiling fans &amp; natural village breeze</td>
+<td data-i18n="amenity_ac_title" data-i18n-html="true"><strong>Air Conditioning</strong></td>
+<td data-i18n="sp_030">Included (High-efficiency split AC)</td>
+<td data-i18n="sp_031">Ceiling fans &amp; natural village breeze</td>
 </tr>
 <tr>
-<td><strong>Attached Bathroom</strong></td>
-<td>Yes, private with hot water geyser</td>
-<td>Yes, private with hot water geyser</td>
+<td data-i18n="sp_032_html"><strong>Attached Bathroom</strong></td>
+<td data-i18n="sp_033">Yes, private with hot water geyser</td>
+<td data-i18n="sp_033">Yes, private with hot water geyser</td>
 </tr>
 <tr>
-<td><strong>Guest Capacity</strong></td>
-<td>1 to 7 guests per unit</td>
-<td>1 to 7 guests per unit</td>
+<td data-i18n="sp_034_html"><strong>Guest Capacity</strong></td>
+<td data-i18n="sp_035">1 to 7 guests per unit</td>
+<td data-i18n="sp_035">1 to 7 guests per unit</td>
 </tr>
 <tr>
-<td><strong>Wi-Fi &amp; Power Backup</strong></td>
-<td>Included (High-speed Wi-Fi &amp; Inverter)</td>
-<td>Included (High-speed Wi-Fi &amp; Inverter)</td>
+<td data-i18n="sp_036_html"><strong>Wi-Fi &amp; Power Backup</strong></td>
+<td data-i18n="sp_037">Included (High-speed Wi-Fi &amp; Inverter)</td>
+<td data-i18n="sp_037">Included (High-speed Wi-Fi &amp; Inverter)</td>
 </tr>
 <tr>
-<td><strong>Kitchen &amp; Refrigerator</strong></td>
-<td>Included</td>
-<td>Included</td>
+<td data-i18n="sp_038_html"><strong>Kitchen &amp; Refrigerator</strong></td>
+<td data-i18n="sp_039">Included</td>
+<td data-i18n="sp_039">Included</td>
 </tr>
 <tr>
-<td><strong>Starting Rate</strong></td>
-<td>From ₹1,500 / 24 hours</td>
-<td>From ₹1,500 / 24 hours</td>
+<td data-i18n="sp_040_html"><strong>Starting Rate</strong></td>
+<td data-i18n="sp_041">From ₹1,500 / 24 hours</td>
+<td data-i18n="sp_041">From ₹1,500 / 24 hours</td>
 </tr>
 <tr>
-<td><strong>Booking Action</strong></td>
-<td><a class="btn btn-primary btn-sm" href="tel:+916381397636">Call to Reserve AC</a></td>
-<td><a class="btn btn-outline btn-sm" href="tel:+916381397636">Call to Reserve Non-AC</a></td>
+<td data-i18n="sp_042_html"><strong>Booking Action</strong></td>
+<td data-i18n="sp_043_html"><a class="btn btn-primary btn-sm" href="tel:+916381397636" data-i18n="sp_044">Call to Reserve AC</a></td>
+<td data-i18n="sp_045_html"><a class="btn btn-outline btn-sm" href="tel:+916381397636" data-i18n="sp_046">Call to Reserve Non-AC</a></td>
 </tr>
 </tbody>
 </table>
@@ -283,34 +332,34 @@ Call Now
 <section class="section gallery-section" id="gallery" style="background: #faf8f2;">
 <div class="container gallery-layout">
 <div>
-<span class="section-label">REAL ROOM PHOTOS</span>
-<h2>Take a Look Inside Our 1BHK Units.</h2>
-<p>Clean, genuine photographs of the actual rooms, living spaces, and bathrooms at Nisha Home Stay.</p>
-<a class="btn btn-dark" href="tel:+916381397636" data-track="gallery_call">Call: +91 63813 97636</a>
+<span class="section-label" data-i18n="sp_047">REAL ROOM PHOTOS</span>
+<h2 data-i18n="sp_048">Take a Look Inside Our 1BHK Units.</h2>
+<p data-i18n="sp_049">Clean, genuine photographs of the actual rooms, living spaces, and bathrooms at Nisha Home Stay.</p>
+<a class="btn btn-dark" href="tel:+916381397636" data-track="gallery_call" data-i18n="faq_btn_call">Call: +91 63813 97636</a>
 </div>
 <div class="gallery-grid">
 <button aria-label="View Bedroom" class="gallery-item" data-image="../images/bedroom2.webp">
-<img alt="Furnished bedroom at Nisha Home Stay near Isha" loading="lazy" src="../images/bedroom2.webp"/>
+<img alt="Furnished bedroom at Nisha Home Stay near Isha" loading="lazy" src="../images/bedroom2.webp" height="1600" width="1200"/>
 <span>Bedroom ↗</span>
 </button>
 <button aria-label="View Attached Bathroom" class="gallery-item" data-image="../images/bathroom2.webp">
-<img alt="Attached clean bathroom with geyser at Nisha Home Stay" loading="lazy" src="../images/bathroom2.webp"/>
+<img alt="Attached clean bathroom with geyser at Nisha Home Stay" loading="lazy" src="../images/bathroom2.webp" height="1600" width="1200"/>
 <span>Attached Bathroom ↗</span>
 </button>
 <button aria-label="View Living Room" class="gallery-item" data-image="../images/living-room2.webp">
-<img alt="Furnished living hall for families at Nisha Home Stay" loading="lazy" src="../images/living-room2.webp"/>
+<img alt="Furnished living hall for families at Nisha Home Stay" loading="lazy" src="../images/living-room2.webp" height="1600" width="1200"/>
 <span>Living Room ↗</span>
 </button>
 <button aria-label="View Kitchen Space" class="gallery-item" data-image="../images/kitchen2.webp">
-<img alt="Kitchen and refrigerator space at Nisha Home Stay" loading="lazy" src="../images/kitchen2.webp"/>
+<img alt="Kitchen and refrigerator space at Nisha Home Stay" loading="lazy" src="../images/kitchen2.webp" height="1600" width="1200"/>
 <span>Kitchen Space ↗</span>
 </button>
 <button aria-label="View Room Unit 1" class="gallery-item" data-image="../images/room1.webp">
-<img alt="1BHK unit interior at Nisha Home Stay Semmedu" loading="lazy" src="../images/room1.webp"/>
+<img alt="1BHK unit interior at Nisha Home Stay Semmedu" loading="lazy" src="../images/room1.webp" height="1280" width="1280"/>
 <span>Unit 1 ↗</span>
 </button>
 <button aria-label="View Room Unit 2" class="gallery-item" data-image="../images/room2.webp">
-<img alt="Spacious 1BHK room setup at Nisha Home Stay" loading="lazy" src="../images/room2.webp"/>
+<img alt="Spacious 1BHK room setup at Nisha Home Stay" loading="lazy" src="../images/room2.webp" height="1280" width="1280"/>
 <span>Unit 2 ↗</span>
 </button>
 </div>
@@ -320,53 +369,56 @@ Call Now
 <section class="section" id="pricing">
 <div class="container">
 <div class="section-heading centered">
-<span class="section-label">ROOM TARIFF BREAKDOWN</span>
-<h2>Rates by Number of Guests</h2>
-<p>Each unit accommodates up to 7 people. Pricing is charged transparently per unit per 24-hour stay.</p>
+<span class="section-label" data-i18n="sp_050">ROOM TARIFF BREAKDOWN</span>
+<h2 data-i18n="sp_051">Rates by Number of Guests</h2>
+<p data-i18n="sp_052">Each unit accommodates up to 7 people. Pricing is charged transparently per unit per 24-hour stay.</p>
 </div>
 
 <div class="pricing-grid">
 <article class="price-card">
-<span class="price-guests">1 GUEST</span>
+<span class="price-guests" data-i18n="price_guest_1_upper">1 GUEST</span>
 <div class="price"><small>₹</small>1,500</div>
-<span class="price-period">per 24-hour stay</span>
+<span class="price-period" data-i18n="sp_053">per 24-hour stay</span>
 <div class="price-divider"></div>
-<p>Single occupant stay in full 1BHK unit.</p>
-<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_1">Call to Book: +91 63813 97636</a>
+<p data-i18n="sp_054">Single occupant stay in full 1BHK unit.</p>
+<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_1" data-i18n="price_call_prefix">Call to Book: +91 63813 97636</a>
 </article>
 <article class="price-card">
-<span class="price-guests">2 GUESTS</span>
+<span class="price-guests" data-i18n="price_guest_2_upper">2 GUESTS</span>
 <div class="price"><small>₹</small>2,000</div>
-<span class="price-period">per 24-hour stay</span>
+<span class="price-period" data-i18n="sp_053">per 24-hour stay</span>
 <div class="price-divider"></div>
-<p>Ideal for couples or two friends.</p>
-<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_2">Call to Book: +91 63813 97636</a>
+<p data-i18n="price_2_desc">Ideal for couples or two friends.</p>
+<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_2" data-i18n="price_call_prefix">Call to Book: +91 63813 97636</a>
 </article>
 <article class="price-card">
-<span class="price-guests">3 GUESTS</span>
+<span class="price-guests" data-i18n="price_guest_3_upper">3 GUESTS</span>
 <div class="price"><small>₹</small>2,500</div>
-<span class="price-period">per 24-hour stay</span>
+<span class="price-period" data-i18n="sp_053">per 24-hour stay</span>
 <div class="price-divider"></div>
-<p>Comfortable for small family with child.</p>
-<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_3">Call to Book: +91 63813 97636</a>
+<p data-i18n="sp_055">Comfortable for small family with child.</p>
+<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_3" data-i18n="price_call_prefix">Call to Book: +91 63813 97636</a>
 </article>
 <article class="price-card featured">
-<span class="popular">POPULAR</span>
-<span class="price-guests">4–5 GUESTS</span>
+<span class="popular" data-i18n="price_popular_badge">POPULAR</span>
+<span class="price-guests" data-i18n="price_guest_4_5_upper">4–5 GUESTS</span>
 <div class="price"><small>₹</small>3,000</div>
-<span class="price-period">per 24-hour stay</span>
+<span class="price-period" data-i18n="sp_053">per 24-hour stay</span>
 <div class="price-divider"></div>
-<p>Spacious layout for family &amp; friends.</p>
-<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_4">Call to Book: +91 63813 97636</a>
+<p data-i18n="sp_056">Spacious layout for family &amp; friends.</p>
+<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_4" data-i18n="price_call_prefix">Call to Book: +91 63813 97636</a>
 </article>
 <article class="price-card">
-<span class="price-guests">6–7 GUESTS</span>
+<span class="price-guests" data-i18n="price_guest_6_7_upper">6–7 GUESTS</span>
 <div class="price"><small>₹</small>3,500</div>
-<span class="price-period">per 24-hour stay</span>
+<span class="price-period" data-i18n="sp_053">per 24-hour stay</span>
 <div class="price-divider"></div>
-<p>Max unit capacity for entire family.</p>
-<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_6">Call to Book: +91 63813 97636</a>
+<p data-i18n="sp_057">Max unit capacity for entire family.</p>
+<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_6" data-i18n="price_call_prefix">Call to Book: +91 63813 97636</a>
 </article>
+</div>
+<div style="text-align: center; margin-top: 24px;">
+<p class="small-copy" data-i18n="ctx_rooms_links_html" data-i18n-html="true">Explore stays by landmark: <a href="../homestay-near-isha-yoga-center/" style="color: #163d34; font-weight: 700; text-decoration: underline;">Homestay Near Isha Yoga Center</a> &bull; <a href="../budget-stay-isha/" style="color: #163d34; font-weight: 700; text-decoration: underline;">Budget Stay Near Isha</a> &bull; <a href="../rooms-near-adiyogi/" style="color: #163d34; font-weight: 700; text-decoration: underline;">Rooms Near Adiyogi</a> &bull; <a href="../location/" style="color: #163d34; font-weight: 700; text-decoration: underline;">Directions &amp; Map</a></p>
 </div>
 </div>
 </section>
@@ -374,48 +426,48 @@ Call Now
 <section class="section faq-section" id="faq" style="background: #edf1e7;">
 <div class="container faq-grid">
 <div class="faq-intro">
-<span class="section-label">FAQS</span>
-<h2>Frequently Asked Questions About Our Rooms</h2>
-<p>Need confirmation on specific amenities or availability? Contact us directly.</p>
+<span class="section-label" data-i18n="sp_058">FAQS</span>
+<h2 data-i18n="sp_059">Frequently Asked Questions About Our Rooms</h2>
+<p data-i18n="sp_060">Need confirmation on specific amenities or availability? Contact us directly.</p>
 <div style="margin-top: 15px;">
-<a class="btn btn-primary" href="tel:+916381397636" data-track="faq_call">Call: +91 63813 97636</a>
+<a class="btn btn-primary" href="tel:+916381397636" data-track="faq_call" data-i18n="faq_btn_call">Call: +91 63813 97636</a>
 </div>
 </div>
 <div class="faq-list">
 <div class="faq-item">
-<button class="faq-question">
+<button class="faq-question" data-i18n="sp_061_html">
 <span>Do all three units have private attached bathrooms?</span>
 <span>+</span>
 </button>
-<div class="faq-answer">
-<p>Yes. Each of our three furnished 1BHK units features its own private attached bathroom with modern ceramic fittings, shower, and water heater (geyser) for hot water.</p>
+<div class="faq-answer" data-i18n="sp_062_html">
+<p data-i18n="sp_063">Yes. Each of our three furnished 1BHK units features its own private attached bathroom with modern ceramic fittings, shower, and water heater (geyser) for hot water.</p>
 </div>
 </div>
 <div class="faq-item">
-<button class="faq-question">
+<button class="faq-question" data-i18n="sp_064_html">
 <span>What is the difference between AC and Non-AC room options?</span>
 <span>+</span>
 </button>
-<div class="faq-answer">
-<p>AC units feature efficient split air conditioning for warm days. Non-AC units offer cool natural ventilation through large windows with ceiling fans in a quiet village setting, providing an affordable option.</p>
+<div class="faq-answer" data-i18n="sp_065_html">
+<p data-i18n="sp_066">AC units feature efficient split air conditioning for warm days. Non-AC units offer cool natural ventilation through large windows with ceiling fans in a quiet village setting, providing an affordable option.</p>
 </div>
 </div>
 <div class="faq-item">
-<button class="faq-question">
+<button class="faq-question" data-i18n="sp_067_html">
 <span>How many guests can stay in a single 1BHK unit?</span>
 <span>+</span>
 </button>
-<div class="faq-answer">
-<p>Each 1BHK unit can comfortably accommodate from 1 to 7 guests. Units consist of a master bedroom with double bed plus a spacious living hall where additional comfortable bedding is arranged for larger families.</p>
+<div class="faq-answer" data-i18n="sp_068_html">
+<p data-i18n="sp_069">Each 1BHK unit can comfortably accommodate from 1 to 7 guests. Units consist of a master bedroom with double bed plus a spacious living hall where additional comfortable bedding is arranged for larger families.</p>
 </div>
 </div>
 <div class="faq-item">
-<button class="faq-question">
+<button class="faq-question" data-i18n="sp_070_html">
 <span>Are budget rooms available near Isha Yoga Center?</span>
 <span>+</span>
 </button>
-<div class="faq-answer">
-<p>Yes. Nisha Home Stay offers clean, furnished budget rooms near Isha Yoga Center with AC and Non-AC options starting from ₹1,500 per 24 hours, private attached bathrooms with geyser, Wi-Fi, and parking.</p>
+<div class="faq-answer" data-i18n="sp_071_html">
+<p data-i18n="sp_072">Yes. Nisha Home Stay offers clean, furnished budget rooms near Isha Yoga Center with AC and Non-AC options starting from ₹1,500 per 24 hours, private attached bathrooms with geyser, Wi-Fi, and parking.</p>
 </div>
 </div>
 </div>
@@ -425,31 +477,31 @@ Call Now
 <section class="booking-section" id="booking">
 <div class="container booking-grid">
 <div class="booking-copy">
-<span class="section-label">BOOK YOUR ROOM</span>
-<h2>Reserve Your 1BHK Unit Today</h2>
-<p>Speak to our hosts directly on +91 63813 97636 for immediate room allocation, or submit your dates via WhatsApp.</p>
+<span class="section-label" data-i18n="sp_073">BOOK YOUR ROOM</span>
+<h2 data-i18n="sp_074">Reserve Your 1BHK Unit Today</h2>
+<p data-i18n="sp_075">Speak to our hosts directly on +91 63813 97636 for immediate room allocation, or submit your dates via WhatsApp.</p>
 <div class="booking-contact">
 <div>
-<span>PRIMARY BOOKING (CALL)</span>
+<span data-i18n="book_call_primary">PRIMARY BOOKING (CALL)</span>
 <a href="tel:+916381397636" style="font-weight: 700; font-size: 18px; color: #163d34;">+91 63813 97636</a>
 </div>
 <div>
-<span>LOCATION</span>
+<span data-i18n="book_loc_label">LOCATION</span>
 <strong>330/1, NGR Street, Semmedu, Coimbatore</strong>
 </div>
 </div>
 <div style="margin-top: 20px;">
-<a class="btn btn-primary" href="tel:+916381397636" data-track="booking_call">Call to Book: +91 63813 97636</a>
+<a class="btn btn-primary" href="tel:+916381397636" data-track="booking_call" data-i18n="price_call_prefix">Call to Book: +91 63813 97636</a>
 </div>
 </div>
 <form class="booking-form" id="bookingForm">
 <div class="form-row">
 <div class="form-group">
-<label for="name">Full Name *</label>
+<label for="name" data-i18n="form_name_short">Full Name *</label>
 <input autocomplete="name" id="name" name="name" placeholder="Your name" required="" type="text"/>
 </div>
 <div class="form-group">
-<label for="phone">WhatsApp Number *</label>
+<label for="phone" data-i18n="form_phone_short">WhatsApp Number *</label>
 <input autocomplete="tel" id="phone" name="phone" placeholder="+91" required="" type="tel"/>
 </div>
 </div>
@@ -490,39 +542,39 @@ Call Now
 <div class="container footer-grid">
 <div class="footer-brand">
 <a class="logo logo-footer" href="../"><img alt="Nisha Home Stay Logo" class="brand-emblem" height="54" src="../images/nisha-logo-small.webp" width="54"/><span class="logo-text"><strong>NISHA HOME STAY</strong><small>STAY · RELAX · RECONNECT</small></span></a>
-<p>Clean and peaceful furnished AC &amp; Non-AC 1BHK rooms with attached bathrooms in Semmedu near Isha Yoga Center.</p>
+<p data-i18n="sp_076">Clean and peaceful furnished AC &amp; Non-AC 1BHK rooms with attached bathrooms in Semmedu near Isha Yoga Center.</p>
 </div>
 <div class="footer-column">
-<h4>Explore</h4>
-<a href="../rooms/">Rooms &amp; Rates</a>
-<a href="../homestay-near-isha-yoga-center/">Near Isha Yoga Center</a>
-<a href="../budget-stay-isha/">Budget Stay Near Isha</a>
-<a href="../rooms-near-adiyogi/">Near Adiyogi</a>
-<a href="../blog/">Travel Blog &amp; Guides</a>
-<a href="../location/">Location &amp; Directions</a>
+<h4 data-i18n="footer_sub_explore">Explore</h4>
+<a href="../rooms/" data-i18n="sub_rooms_rates">Rooms &amp; Rates</a>
+<a href="../homestay-near-isha-yoga-center/" data-i18n="sub_near_isha">Near Isha Yoga Center</a>
+<a href="../budget-stay-isha/" data-i18n="sub_budget_isha">Budget Stay Near Isha</a>
+<a href="../rooms-near-adiyogi/" data-i18n="sub_near_adiyogi">Near Adiyogi</a>
+<a href="../blog/" data-i18n="sub_blog_guides">Travel Blog &amp; Guides</a>
+<a href="../location/" data-i18n="sub_loc_dir">Location &amp; Directions</a>
 </div>
 <div class="footer-column">
-<h4>Nearby Places</h4>
+<h4 data-i18n="footer_sub_nearby">Nearby Places</h4>
 <a href="https://maps.app.goo.gl/ekVWqvEzYhHTfuY78" rel="noopener noreferrer" target="_blank">Isha Yoga Center (1.8 km)</a>
 <a href="https://maps.app.goo.gl/FvzeuENUoS5MA2Un6" rel="noopener noreferrer" target="_blank">Adiyogi Shiva (2.2 km)</a>
 <a href="https://www.google.com/maps/search/?api=1&amp;query=Velliangiri+Hills+Trekking+Starting+Point+Coimbatore" rel="noopener noreferrer" target="_blank">Velliangiri Hills (5 km)</a>
 </div>
 <div class="footer-column">
-<h4>Direct Booking</h4>
+<h4 data-i18n="footer_sub_booking">Direct Booking</h4>
 <a href="tel:+916381397636" style="color: #edbd65; font-weight: 700;">+91 63813 97636 (Call)</a>
-<a href="https://wa.me/916381397636" rel="noopener noreferrer" target="_blank">WhatsApp Chat</a>
-<span>330/1, NGR Street, Semmedu</span>
-<span>Coimbatore, Tamil Nadu 641114</span>
+<a href="https://wa.me/916381397636" rel="noopener noreferrer" target="_blank" data-i18n="sub_wa_chat">WhatsApp Chat</a>
+<span data-i18n="addr_line1">330/1, NGR Street, Semmedu</span>
+<span data-i18n="addr_line2">Coimbatore, Tamil Nadu 641114</span>
 </div>
 </div>
 <div class="container">
 <div class="dev-promo-card">
 <div class="dev-card-header">
 <svg aria-hidden="true" class="dev-card-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><rect height="14" rx="2" width="20" x="2" y="3"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line><path d="m9 9-2 2 2 2"></path><path d="m15 9 2 2-2 2"></path></svg>
-<span>Website Designed &amp; Developed By</span>
+<span><span data-i18n="footer_dev_title">Website Designed &amp; Developed By</span></span>
 </div>
 <div class="dev-card-brand">DRAFT &amp; DEPLOY</div>
-<p class="dev-card-tagline">Creative Websites. Digital Growth.</p>
+<p class="dev-card-tagline" data-i18n="footer_dev_tagline">Creative Websites. Digital Growth.</p>
 <div class="dev-card-actions">
 <a aria-label="Call Draft and Deploy at 9080632021" class="dev-card-call" href="tel:+919080632021">
 <svg aria-hidden="true" class="dev-btn-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
@@ -541,14 +593,14 @@ Call Now
 </div>
 </footer>
 
-<a aria-label="Chat with Nisha Home Stay on WhatsApp" class="whatsapp-float" href="https://wa.me/916381397636?text=Hello%20Nisha%20Home%20Stay%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability." rel="noopener noreferrer" target="_blank">
+<a aria-label="Chat with Nisha Home Stay on WhatsApp" data-i18n-aria="wa_float_aria" class="whatsapp-float" href="https://wa.me/916381397636?text=Hello%20Nisha%20Home%20Stay%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability." rel="noopener noreferrer" target="_blank">
 <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 2.5A10.5 10.5 0 1 1 10 24.6l-.5-.3-3.1.8.9-3-.3-.5A10.5 10.5 0 0 1 16 5.5zm-4.2 5c-.4 0-.8.1-1 .5-.5.5-1 1.2-1 2.3 0 2.9 3.4 6.7 6.9 7.8 2.1.7 3.5.3 4.2-.7.3-.5.5-1.5.3-1.8l-2.7-1.3c-.3-.1-.5 0-.7.3l-1 1.2c-.2.2-.4.2-.7.1-1.6-.7-2.8-1.8-3.7-3.3-.2-.3-.1-.5.1-.7l.8-1c.1-.2.2-.4.1-.7l-1.2-2.6z" fill="currentColor"></path></svg>
-<span>Chat with us</span>
+<span data-i18n="wa_float_text">Chat with us</span>
 </a>
 
 <dialog aria-label="Property photo" class="lightbox" id="lightbox">
 <button aria-label="Close photo" class="dialog-close" data-close="">×</button>
-<img alt="Property photo" id="lightboxImage" src="../images/hero.webp"/>
+<img alt="Property photo" id="lightboxImage" src="../images/hero.webp" height="768" width="1376"/>
 </dialog>
 
 <script src="../translations.js"></script>

@@ -4,6 +4,29 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="#18221d" name="theme-color"/>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DC5HGC9RF1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.gtag = gtag;
+  (function(){
+    try {
+      var u = new URL(window.location.href);
+      var changed = false;
+      ['name','phone','mobile','tel','email','mail','message','msg','text','whatsapp'].forEach(function(k){
+        if (u.searchParams.has(k)) { u.searchParams.delete(k); changed = true; }
+      });
+      if (changed && window.history && window.history.replaceState) {
+        window.history.replaceState(null, '', u.pathname + u.search + u.hash);
+      }
+    } catch (e) {}
+  })();
+  gtag('js', new Date());
+  gtag('config', 'G-DC5HGC9RF1', {
+    page_referrer: document.referrer ? document.referrer.split('?')[0] : ''
+  });
+</script>
 <title>How to Find a Budget Stay Near Isha | Nisha Home Stay</title>
 <meta content="Complete guide on finding a comfortable budget stay near Isha Yoga Center. Compare ashram dorms, city hotels &amp; local homestays in Semmedu (~1.8 km to Isha) from ₹1,500." name="description"/>
 <meta content="Nisha Home Stay Editorial Team" name="author"/>
@@ -36,9 +59,10 @@
 <meta content="https://www.nishahomestay.com/images/hero.webp" name="twitter:image"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans+Devanagari:wght@400;500;600;700&amp;family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
 <link href="../../style.css" rel="stylesheet"/>
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -47,7 +71,7 @@
       "name": "Nisha Home Stay",
       "image": "https://www.nishahomestay.com/images/hero.webp",
       "telephone": "+916381397636",
-      "priceRange": "₹1,500 - ₹3,500 per day",
+      "priceRange": "₹1500 - ₹3500",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "330/1, NGR Street",
@@ -62,14 +86,23 @@
         "longitude": 76.7594586
       },
       "hasMap": "https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8",
-      "numberOfRooms": 3
+      "numberOfRooms": 3,
+      "url": "https://www.nishahomestay.com/",
+      "currenciesAccepted": "INR",
+      "paymentAccepted": "Cash, UPI",
+      "logo": "https://www.nishahomestay.com/images/nisha-logo-small.webp",
+      "checkinTime": "12:00",
+      "checkoutTime": "11:00"
     },
     {
       "@type": "WebSite",
       "@id": "https://www.nishahomestay.com/#website",
       "url": "https://www.nishahomestay.com/",
       "name": "Nisha Home Stay",
-      "inLanguage": "en-IN"
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://www.nishahomestay.com/#business"
+      }
     },
     {
       "@type": "BlogPosting",
@@ -101,7 +134,10 @@
         "Isha Yoga Center accommodation",
         "Semmedu homestay",
         "Adiyogi stay"
-      ]
+      ],
+      "isPartOf": {
+        "@id": "https://www.nishahomestay.com/#website"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -128,9 +164,10 @@
       ]
     }
   ]
-}</script>
+}
+</script>
 </head>
-<body><a class="skip-link" href="#main">Skip to content</a>
+<body><a class="skip-link" href="#main" data-i18n="skip_content">Skip to content</a>
 <header class="header" id="header">
 <div class="container nav-container">
 <a class="logo" href="../../"><img alt="Nisha Home Stay Logo" class="brand-emblem" height="54" src="../../images/nisha-logo-small.webp" width="54"/><span class="logo-text"><strong>NISHA HOME STAY</strong><small>STAY · RELAX · RECONNECT</small></span></a>
@@ -138,7 +175,7 @@
 <a href="../../" data-i18n="nav_home">Home</a>
 <a href="../../rooms/" data-i18n="nav_rooms">Rooms</a>
 <a href="../../homestay-near-isha-yoga-center/" data-i18n="nav_near_isha">Near Isha</a>
-<a href="../../rooms-near-adiyogi/" data-i18n="nav_near_adiyogi">Near Adiyogi</a>
+<a href="../../rooms-near-adiyogi/" data-i18n="nav_near_adiyogi" data-i18n="sub_near_adiyogi">Near Adiyogi</a>
 <a class="nav-sublink" href="../../blog/" style="color:#efc777;" data-i18n="nav_blog">Blog</a>
 <a href="../../location/" data-i18n="nav_location">Location</a>
 <a href="../../#pricing" data-i18n="nav_pricing">Pricing</a>
@@ -155,6 +192,7 @@
 <li role="presentation"><button type="button" class="lang-option active" role="option" aria-selected="true" data-lang="en">English</button></li>
 <li role="presentation"><button type="button" class="lang-option" role="option" aria-selected="false" data-lang="ta">தமிழ்</button></li>
 <li role="presentation"><button type="button" class="lang-option" role="option" aria-selected="false" data-lang="hi">हिन्दी</button></li>
+<li role="presentation"><button type="button" class="lang-option" role="option" aria-selected="false" data-lang="ml">മലയാളം</button></li>
 </ul>
 </div>
 </nav>
@@ -165,14 +203,14 @@
 </header>
 <main id="main">
 <section class="page-hero">
-<img alt="Budget stay near Isha Yoga Center Coimbatore" class="hero-image" fetchpriority="high" src="../../images/hero-banner.webp"/>
+<img alt="Budget stay near Isha Yoga Center Coimbatore" class="hero-image" fetchpriority="high" src="../../images/hero-banner.webp" height="941" width="1672"/>
 <div class="container hero-content">
-<div class="breadcrumbs">
+<div class="breadcrumbs" data-i18n="sp_381_html">
 <a href="../../">Home</a> <span>/</span> <a href="../">Blog</a> <span>/</span> <span>Budget Stay Near Isha</span>
 </div>
-<span class="section-label" style="color: #edbd65;">ACCOMMODATION GUIDE</span>
-<h1>How to Find a Budget Stay Near Isha Yoga Center, Coimbatore</h1>
-<div class="blog-article-meta">
+<span class="section-label" style="color: #edbd65;" data-i18n="sp_382">ACCOMMODATION GUIDE</span>
+<h1 data-i18n="sp_383">How to Find a Budget Stay Near Isha Yoga Center, Coimbatore</h1>
+<div class="blog-article-meta" data-i18n="sp_384_html">
 <span>By Nisha Home Stay Editorial Team</span>
 <span>·</span>
 <span>Published: November 2026</span>
@@ -187,112 +225,112 @@
 <div class="blog-article-wrapper">
 
 <div class="blog-hero-image">
-<img alt="Furnished exterior of Nisha Home Stay in Semmedu near Isha Yoga Center" loading="lazy" src="../../images/exterior.webp"/>
+<img alt="Furnished exterior of Nisha Home Stay in Semmedu near Isha Yoga Center" loading="lazy" src="../../images/exterior.webp" height="768" width="1376"/>
 </div>
 
 <div class="blog-toc">
-<h4>Table of Contents</h4>
+<h4 data-i18n="sp_385">Table of Contents</h4>
 <ul>
-<li><a href="#introduction">Understanding Your Accommodation Options Near Isha</a></li>
-<li><a href="#factors">Key Factors When Evaluating a Budget Stay</a></li>
-<li><a href="#comparison">Ashram Dorms vs. City Hotels vs. Local Homestays</a></li>
-<li><a href="#pricing-breakdown">Understanding Pricing &amp; Avoiding Hidden Costs</a></li>
-<li><a href="#location-advantage">Location &amp; Commute: The Semmedu Advantage</a></li>
-<li><a href="#family-groups">Tips for Families and Group Visitors</a></li>
-<li><a href="#nisha-details">Why Nisha Home Stay is the Trusted Choice</a></li>
+<li data-i18n="sp_386_html"><a href="#introduction">Understanding Your Accommodation Options Near Isha</a></li>
+<li data-i18n="sp_387_html"><a href="#factors">Key Factors When Evaluating a Budget Stay</a></li>
+<li data-i18n="sp_388_html"><a href="#comparison">Ashram Dorms vs. City Hotels vs. Local Homestays</a></li>
+<li data-i18n="sp_389_html"><a href="#pricing-breakdown">Understanding Pricing &amp; Avoiding Hidden Costs</a></li>
+<li data-i18n="sp_390_html"><a href="#location-advantage">Location &amp; Commute: The Semmedu Advantage</a></li>
+<li data-i18n="sp_391_html"><a href="#family-groups">Tips for Families and Group Visitors</a></li>
+<li data-i18n="sp_392_html"><a href="#nisha-details">Why Nisha Home Stay is the Trusted Choice</a></li>
 </ul>
 </div>
 
 <div class="blog-body">
-<h2 id="introduction">Understanding Your Accommodation Options Near Isha</h2>
-<p>Every year, hundreds of thousands of spiritual seekers, yoga enthusiasts, and sightseers visit the renowned <strong>Isha Yoga Center</strong> and the majestic 112-foot <strong>Adiyogi Shiva Statue</strong> nestled at the foothills of the Velliangiri Mountains outside Coimbatore. For many pilgrims, finding an authentic, comfortable, and truly affordable <strong><a href="../../budget-stay-isha/">budget stay near Isha Yoga Center</a></strong> is one of the most critical parts of planning their journey.</p>
+<h2 id="introduction" data-i18n="sp_393">Understanding Your Accommodation Options Near Isha</h2>
+<p data-i18n="sp_394_html">Every year, hundreds of thousands of spiritual seekers, yoga enthusiasts, and sightseers visit the renowned <strong>Isha Yoga Center</strong> and the majestic 112-foot <strong>Adiyogi Shiva Statue</strong> nestled at the foothills of the Velliangiri Mountains outside Coimbatore. For many pilgrims, finding an authentic, comfortable, and truly affordable <strong><a href="../../budget-stay-isha/">budget stay near Isha Yoga Center</a></strong> is one of the most critical parts of planning their journey.</p>
 
-<p>Because the yoga center is located approximately 30 km west of central Coimbatore, where you choose to lodge dictates your daily commute, budget, and overall peace of mind. Staying in the city center often forces an expensive 60-to-90 minute taxi ride twice each day, while staying right in the immediate perimeter allows you to attend early morning Dhyanalinga meditations and late evening Divya Darshanam shows without travel stress.</p>
+<p data-i18n="sp_395">Because the yoga center is located approximately 30 km west of central Coimbatore, where you choose to lodge dictates your daily commute, budget, and overall peace of mind. Staying in the city center often forces an expensive 60-to-90 minute taxi ride twice each day, while staying right in the immediate perimeter allows you to attend early morning Dhyanalinga meditations and late evening Divya Darshanam shows without travel stress.</p>
 
-<h2 id="factors">Key Factors When Evaluating a Budget Stay Near Isha Yoga Center</h2>
-<p>When searching for a <strong>budget stay near Isha Yoga Center</strong>, price is obviously important, but low room rates shouldn't mean sacrificing cleanliness, safety, or rest. Here are the core factors you must examine before booking:</p>
+<h2 id="factors" data-i18n="sp_396">Key Factors When Evaluating a Budget Stay Near Isha Yoga Center</h2>
+<p data-i18n="sp_397_html">When searching for a <strong>budget stay near Isha Yoga Center</strong>, price is obviously important, but low room rates shouldn't mean sacrificing cleanliness, safety, or rest. Here are the core factors you must examine before booking:</p>
 
 <ul>
-<li><strong>Proximity to the Gates:</strong> Look for lodging within 2 km of the entrance. This allows you to reach the center in under 10 minutes by auto, car, or scooter.</li>
-<li><strong>Private Attached Bathrooms:</strong> After long hours of meditation or exploring the foothills, having a clean, private bathroom with a 24-hour water heater (geyser) is essential.</li>
-<li><strong>Climate Control Flexibility:</strong> The foothills experience warm daytime temperatures and cool nights. Look for accommodation offering both AC and Non-AC room tiers so you only pay for what you need.</li>
-<li><strong>Transparent Pricing:</strong> Beware of hotels that inflate rates during weekends or festivals. A dependable homestay will maintain transparent daily rates.</li>
-<li><strong>Kitchen &amp; Parking Facilities:</strong> Having access to a refrigerator and dining hall is invaluable for families and guests on extended spiritual retreats.</li>
+<li data-i18n="sp_398_html"><strong>Proximity to the Gates:</strong> Look for lodging within 2 km of the entrance. This allows you to reach the center in under 10 minutes by auto, car, or scooter.</li>
+<li data-i18n="sp_399_html"><strong>Private Attached Bathrooms:</strong> After long hours of meditation or exploring the foothills, having a clean, private bathroom with a 24-hour water heater (geyser) is essential.</li>
+<li data-i18n="sp_400_html"><strong>Climate Control Flexibility:</strong> The foothills experience warm daytime temperatures and cool nights. Look for accommodation offering both AC and Non-AC room tiers so you only pay for what you need.</li>
+<li data-i18n="sp_401_html"><strong>Transparent Pricing:</strong> Beware of hotels that inflate rates during weekends or festivals. A dependable homestay will maintain transparent daily rates.</li>
+<li data-i18n="sp_402_html"><strong>Kitchen &amp; Parking Facilities:</strong> Having access to a refrigerator and dining hall is invaluable for families and guests on extended spiritual retreats.</li>
 </ul>
 
 <div class="blog-callout">
-<h4>Distance Reality Check</h4>
-<p>Always verify the exact road distance before confirming your stay. Nisha Home Stay is located at 330/1 NGR Street in Semmedu: <strong>Isha Yoga Center is approximately 1.8 km (8 minutes driving)</strong>, and <strong>Adiyogi Shiva Statue is approximately 2.2 km (10 minutes driving)</strong>. You avoid all city traffic jams entirely.</p>
+<h4 data-i18n="sp_403">Distance Reality Check</h4>
+<p data-i18n="sp_404_html">Always verify the exact road distance before confirming your stay. Nisha Home Stay is located at 330/1 NGR Street in Semmedu: <strong>Isha Yoga Center is approximately 1.8 km (8 minutes driving)</strong>, and <strong>Adiyogi Shiva Statue is approximately 2.2 km (10 minutes driving)</strong>. You avoid all city traffic jams entirely.</p>
 </div>
 
-<h2 id="comparison">Ashram Dorms vs. City Hotels vs. Local Homestays</h2>
-<p>Visitors typically choose between three main categories of accommodation:</p>
+<h2 id="comparison" data-i18n="sp_405">Ashram Dorms vs. City Hotels vs. Local Homestays</h2>
+<p data-i18n="sp_406">Visitors typically choose between three main categories of accommodation:</p>
 
 <table class="info-table">
 <thead>
 <tr>
-<th>Accommodation Type</th>
-<th>Average Daily Cost</th>
-<th>Distance to Isha</th>
-<th>Privacy &amp; Flexibility</th>
+<th data-i18n="sp_407">Accommodation Type</th>
+<th data-i18n="sp_408">Average Daily Cost</th>
+<th data-i18n="sp_409">Distance to Isha</th>
+<th data-i18n="sp_410">Privacy &amp; Flexibility</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Ashram Dormitories</strong></td>
-<td>Budget-friendly</td>
-<td>On-site / walking</td>
-<td>Shared facilities, fixed timings, advance booking mandatory</td>
+<td data-i18n="sp_411_html"><strong>Ashram Dormitories</strong></td>
+<td data-i18n="sp_412">Budget-friendly</td>
+<td data-i18n="sp_413">On-site / walking</td>
+<td data-i18n="sp_414">Shared facilities, fixed timings, advance booking mandatory</td>
 </tr>
 <tr>
-<td><strong>Coimbatore City Hotels</strong></td>
+<td data-i18n="sp_415_html"><strong>Coimbatore City Hotels</strong></td>
 <td>₹2,500 – ₹6,000+</td>
-<td>28 – 35 km (60-90 mins)</td>
-<td>High commute costs (₹1,500–₹2,500/day taxi fares)</td>
+<td data-i18n="sp_416">28 – 35 km (60-90 mins)</td>
+<td data-i18n="sp_417">High commute costs (₹1,500–₹2,500/day taxi fares)</td>
 </tr>
 <tr>
-<td><strong>Nisha Home Stay (Semmedu)</strong></td>
-<td><strong>From ₹1,500 / 24 hrs</strong></td>
-<td><strong>1.8 km (8 mins)</strong></td>
-<td><strong>Private 1BHK units, attached baths, flexible entry, zero commute stress</strong></td>
+<td data-i18n="sp_418_html"><strong>Nisha Home Stay (Semmedu)</strong></td>
+<td data-i18n="sp_419_html"><strong>From ₹1,500 / 24 hrs</strong></td>
+<td data-i18n="sp_420_html"><strong>1.8 km (8 mins)</strong></td>
+<td data-i18n="sp_421_html"><strong>Private 1BHK units, attached baths, flexible entry, zero commute stress</strong></td>
 </tr>
 </tbody>
 </table>
 
-<h2 id="pricing-breakdown">Understanding Pricing &amp; Avoiding Hidden Costs</h2>
-<p>A common trap when booking budget accommodation near Isha Foundation is hidden costs. A distant hotel room advertised for ₹1,200 often ends up costing over ₹4,000 per day once you factor in round-trip auto or cab fares to Semmedu.</p>
+<h2 id="pricing-breakdown" data-i18n="sp_422">Understanding Pricing &amp; Avoiding Hidden Costs</h2>
+<p data-i18n="sp_423">A common trap when booking budget accommodation near Isha Foundation is hidden costs. A distant hotel room advertised for ₹1,200 often ends up costing over ₹4,000 per day once you factor in round-trip auto or cab fares to Semmedu.</p>
 
-<p>At <strong><a href="../../">Nisha Home Stay</a></strong>, rates are completely transparent and structured on a 24-hour occupancy basis:</p>
+<p data-i18n="sp_424_html">At <strong><a href="../../">Nisha Home Stay</a></strong>, rates are completely transparent and structured on a 24-hour occupancy basis:</p>
 <ul>
-<li><strong>1 Guest:</strong> ₹1,500 per 24 hours</li>
-<li><strong>2 Guests:</strong> ₹2,000 per 24 hours</li>
-<li><strong>3 Guests:</strong> ₹2,500 per 24 hours</li>
-<li><strong>4–5 Guests:</strong> ₹3,000 per 24 hours</li>
-<li><strong>6–7 Guests:</strong> ₹3,500 per 24 hours</li>
+<li data-i18n="sp_425_html"><strong>1 Guest:</strong> ₹1,500 per 24 hours</li>
+<li data-i18n="sp_426_html"><strong>2 Guests:</strong> ₹2,000 per 24 hours</li>
+<li data-i18n="sp_427_html"><strong>3 Guests:</strong> ₹2,500 per 24 hours</li>
+<li data-i18n="sp_428_html"><strong>4–5 Guests:</strong> ₹3,000 per 24 hours</li>
+<li data-i18n="sp_429_html"><strong>6–7 Guests:</strong> ₹3,500 per 24 hours</li>
 </ul>
-<p>Each unit is a furnished 1BHK home featuring a master bedroom, living hall, private attached bath, and kitchen amenities. Explore our complete <a href="../../rooms/">rooms and tariff page</a> for detailed room specifications.</p>
+<p data-i18n="sp_430_html">Each unit is a furnished 1BHK home featuring a master bedroom, living hall, private attached bath, and kitchen amenities. Explore our complete <a href="../../rooms/">rooms and tariff page</a> for detailed room specifications.</p>
 
-<h2 id="location-advantage">Location &amp; Commute: The Semmedu Advantage</h2>
-<p>Semmedu is the peaceful, green rural village situated right along the Siruvani approach corridor to the Isha Yoga Center. Choosing a <strong><a href="../../homestay-near-isha-yoga-center/">homestay near Isha Yoga Center</a></strong> in Semmedu provides substantial practical advantages:</p>
+<h2 id="location-advantage" data-i18n="sp_431">Location &amp; Commute: The Semmedu Advantage</h2>
+<p data-i18n="sp_432_html">Semmedu is the peaceful, green rural village situated right along the Siruvani approach corridor to the Isha Yoga Center. Choosing a <strong><a href="../../homestay-near-isha-yoga-center/">homestay near Isha Yoga Center</a></strong> in Semmedu provides substantial practical advantages:</p>
 <ol>
-<li><strong>Convenient Road Access:</strong> Reach the main entrance in approximately 8 minutes by road (~1.8 km).</li>
-<li><strong>Local Transport:</strong> Autos and town buses (Route 14D and Siruvani services) pass through Semmedu frequently.</li>
-<li><strong>Proximity to Adiyogi:</strong> Experience the 7:00 PM Divya Darshanam laser show and return to your peaceful room in just 10 minutes (~2.2 km).</li>
-<li><strong>Trekking &amp; Nature:</strong> The sacred Velliangiri Foothills &amp; Trekking Starting Point is approximately 5 km away.</li>
+<li data-i18n="sp_433_html"><strong>Convenient Road Access:</strong> Reach the main entrance in approximately 8 minutes by road (~1.8 km).</li>
+<li data-i18n="sp_434_html"><strong>Local Transport:</strong> Autos and town buses (Route 14D and Siruvani services) pass through Semmedu frequently.</li>
+<li data-i18n="sp_435_html"><strong>Proximity to Adiyogi:</strong> Experience the 7:00 PM Divya Darshanam laser show and return to your peaceful room in just 10 minutes (~2.2 km).</li>
+<li data-i18n="sp_436_html"><strong>Trekking &amp; Nature:</strong> The sacred Velliangiri Foothills &amp; Trekking Starting Point is approximately 5 km away.</li>
 </ol>
 
-<h2 id="family-groups">Tips for Families and Group Visitors</h2>
-<p>Spiritual travel is often shared with family members, including elderly parents or young children. Booking multiple cramped hotel rooms frequently divides the family and spikes overall costs. A 1BHK homestay format gives your family a private living room, dining space, and home-like atmosphere where everyone stays together under one roof.</p>
+<h2 id="family-groups" data-i18n="sp_437">Tips for Families and Group Visitors</h2>
+<p data-i18n="sp_438">Spiritual travel is often shared with family members, including elderly parents or young children. Booking multiple cramped hotel rooms frequently divides the family and spikes overall costs. A 1BHK homestay format gives your family a private living room, dining space, and home-like atmosphere where everyone stays together under one roof.</p>
 
-<h2 id="nisha-details">Why Nisha Home Stay is the Trusted Choice</h2>
-<p>Nisha Home Stay offers three independent, clean, and fully furnished 1BHK units designed specifically for spiritual visitors, families, and solo pilgrims seeking a <strong>budget stay near Isha Yoga Center</strong>. We offer:</p>
+<h2 id="nisha-details" data-i18n="sp_439">Why Nisha Home Stay is the Trusted Choice</h2>
+<p data-i18n="sp_440_html">Nisha Home Stay offers three independent, clean, and fully furnished 1BHK units designed specifically for spiritual visitors, families, and solo pilgrims seeking a <strong>budget stay near Isha Yoga Center</strong>. We offer:</p>
 <ul>
-<li>Furnished AC and Non-AC room options.</li>
-<li>Clean private attached bathrooms with geyser.</li>
-<li>High-speed Wi-Fi and power backup.</li>
-<li>Refrigerator and light kitchen access.</li>
-<li>Fresh South Indian vegetarian home-cooked meals upon advance request.</li>
-<li>Assistance with local auto arrangements and C-Form support for international pilgrims.</li>
+<li data-i18n="sp_441">Furnished AC and Non-AC room options.</li>
+<li data-i18n="sp_442">Clean private attached bathrooms with geyser.</li>
+<li data-i18n="sp_443">High-speed Wi-Fi and power backup.</li>
+<li data-i18n="sp_444">Refrigerator and light kitchen access.</li>
+<li data-i18n="sp_445">Fresh South Indian vegetarian home-cooked meals upon advance request.</li>
+<li data-i18n="sp_446">Assistance with local auto arrangements and C-Form support for international pilgrims.</li>
 </ul>
 </div>
 
@@ -300,20 +338,20 @@
 <div class="blog-author-card">
 <div class="blog-author-avatar">N</div>
 <div class="blog-author-info">
-<h4>Nisha Home Stay Editorial Team</h4>
-<p>Local hospitality guides based in Semmedu, Coimbatore. We provide authentic, verified travel and accommodation advice for pilgrims visiting Isha Yoga Center, Adiyogi Shiva Statue, and Velliangiri Foothills.</p>
+<h4 data-i18n="sp_447">Nisha Home Stay Editorial Team</h4>
+<p data-i18n="sp_448">Local hospitality guides based in Semmedu, Coimbatore. We provide authentic, verified travel and accommodation advice for pilgrims visiting Isha Yoga Center, Adiyogi Shiva Statue, and Velliangiri Foothills.</p>
 </div>
 </div>
 
 <!-- Direct Booking CTA Box -->
 <div class="blog-cta-banner" id="booking">
-<span class="section-label" style="color: #edbd65;">READY TO VISIT ISHA?</span>
-<h3>Book Your Budget Stay Near Isha Yoga Center</h3>
-<p>Spacious, clean 1BHK accommodation just 8 minutes (~1.8 km) from Isha Yoga Center and 10 minutes (~2.2 km) from Adiyogi. Clean rates from ₹1,500/day.</p>
+<span class="section-label" style="color: #edbd65;" data-i18n="sp_449">READY TO VISIT ISHA?</span>
+<h3 data-i18n="sp_275">Book Your Budget Stay Near Isha Yoga Center</h3>
+<p data-i18n="sp_450">Spacious, clean 1BHK accommodation just 8 minutes (~1.8 km) from Isha Yoga Center and 10 minutes (~2.2 km) from Adiyogi. Clean rates from ₹1,500/day.</p>
 <div class="blog-cta-actions">
-<a class="btn btn-primary" href="tel:+916381397636" data-track="blog_article_call">Call +91 63813 97636</a>
-<a class="btn btn-light" href="https://wa.me/916381397636?text=Hello%20Nisha%20Home%20Stay%2C%20I%20read%20your%20budget%20stay%20guide%20and%20would%20like%20to%20check%20room%20availability." rel="noopener noreferrer" target="_blank" data-track="blog_article_whatsapp">Chat on WhatsApp →</a>
-<a class="btn btn-outline" href="../../budget-stay-isha/" style="color:#ffffff; border-color:rgba(255,255,255,0.4);">View Budget Stay Page</a>
+<a class="btn btn-primary" href="tel:+916381397636" data-track="blog_article_call" data-i18n="about_btn_call">Call +91 63813 97636</a>
+<a class="btn btn-light" href="https://wa.me/916381397636?text=Hello%20Nisha%20Home%20Stay%2C%20I%20read%20your%20budget%20stay%20guide%20and%20would%20like%20to%20check%20room%20availability." rel="noopener noreferrer" target="_blank" data-track="blog_article_whatsapp" data-i18n="sp_378">Chat on WhatsApp →</a>
+<a class="btn btn-outline" href="../../budget-stay-isha/" style="color:#ffffff; border-color:rgba(255,255,255,0.4);" data-i18n="sp_451">View Budget Stay Page</a>
 </div>
 </div>
 
@@ -326,30 +364,30 @@
 <div class="container footer-grid">
 <div class="footer-brand">
 <a class="logo logo-footer" href="../../"><img alt="Nisha Home Stay Logo" class="brand-emblem" height="54" src="../../images/nisha-logo-small.webp" width="54"/><span class="logo-text"><strong>NISHA HOME STAY</strong><small>STAY · RELAX · RECONNECT</small></span></a>
-<p>Comfortable fully furnished Three 1BHK units with AC and Non-AC rooms in Semmedu, approximately 1.8 km from Isha Yoga Center and 2.2 km from Adiyogi.</p>
+<p data-i18n="sp_379">Comfortable fully furnished Three 1BHK units with AC and Non-AC rooms in Semmedu, approximately 1.8 km from Isha Yoga Center and 2.2 km from Adiyogi.</p>
 </div>
 <div class="footer-column">
-<h4>Explore</h4>
-<a href="../../rooms/">Rooms &amp; Rates</a>
-<a href="../../homestay-near-isha-yoga-center/">Near Isha Yoga Center</a>
-<a href="../../budget-stay-isha/">Budget Stay Near Isha</a>
-<a href="../../rooms-near-adiyogi/">Near Adiyogi</a>
-<a href="../../blog/">Travel Blog &amp; Guides</a>
-<a href="../../location/">Location &amp; Directions</a>
+<h4 data-i18n="footer_sub_explore">Explore</h4>
+<a href="../../rooms/" data-i18n="sub_rooms_rates">Rooms &amp; Rates</a>
+<a href="../../homestay-near-isha-yoga-center/" data-i18n="sub_near_isha">Near Isha Yoga Center</a>
+<a href="../../budget-stay-isha/" data-i18n="sub_budget_isha">Budget Stay Near Isha</a>
+<a href="../../rooms-near-adiyogi/" data-i18n="sub_near_adiyogi">Near Adiyogi</a>
+<a href="../../blog/" data-i18n="sub_blog_guides">Travel Blog &amp; Guides</a>
+<a href="../../location/" data-i18n="sub_loc_dir">Location &amp; Directions</a>
 </div>
 <div class="footer-column">
-<h4>Nearby Attractions</h4>
+<h4 data-i18n="sp_380">Nearby Attractions</h4>
 <a href="https://maps.app.goo.gl/ekVWqvEzYhHTfuY78" rel="noopener noreferrer" target="_blank">Isha Yoga Center (1.8 km)</a>
 <a href="https://maps.app.goo.gl/FvzeuENUoS5MA2Un6" rel="noopener noreferrer" target="_blank">Adiyogi Shiva (2.2 km)</a>
 <a href="https://www.google.com/maps/search/?api=1&amp;query=Velliangiri+Hills+Trekking+Starting+Point+Coimbatore" rel="noopener noreferrer" target="_blank">Velliangiri Hills (5 km)</a>
 <a href="../../#amenities">Property Amenities</a>
 </div>
 <div class="footer-column">
-<h4>Direct Booking</h4>
+<h4 data-i18n="footer_sub_booking">Direct Booking</h4>
 <a href="tel:+916381397636" style="color: #edbd65; font-weight: 700;">+91 63813 97636 (Call)</a>
-<a href="https://wa.me/916381397636" rel="noopener noreferrer" target="_blank">WhatsApp Chat</a>
-<span>330/1, NGR Street, Semmedu</span>
-<span>Coimbatore, Tamil Nadu 641114</span>
+<a href="https://wa.me/916381397636" rel="noopener noreferrer" target="_blank" data-i18n="sub_wa_chat">WhatsApp Chat</a>
+<span data-i18n="addr_line1">330/1, NGR Street, Semmedu</span>
+<span data-i18n="addr_line2">Coimbatore, Tamil Nadu 641114</span>
 </div>
 </div>
 <div class="container">
@@ -362,10 +400,10 @@
 <line x1="12" y1="17" x2="12" y2="21"></line>
 </svg>
 </div>
-<span class="dev-card-credit-label">Website Designed &amp; Developed By</span>
+<span class="dev-card-credit-label"><span data-i18n="footer_dev_title">Website Designed &amp; Developed By</span></span>
 </div>
 <div class="dev-card-brand">DRAFT &amp; DEPLOY</div>
-<p class="dev-card-tagline">Creative Websites. Digital Growth.</p>
+<p class="dev-card-tagline" data-i18n="footer_dev_tagline">Creative Websites. Digital Growth.</p>
 <div class="dev-card-actions">
 <a aria-label="Call Draft and Deploy at 9080632021" class="dev-card-call" href="tel:+919080632021">
 <svg aria-hidden="true" class="dev-btn-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
@@ -383,9 +421,9 @@
 <span>Semmedu · Coimbatore · Tamil Nadu 641114</span>
 </div>
 </footer>
-<a aria-label="Chat with Nisha Home Stay on WhatsApp" class="whatsapp-float" href="https://wa.me/916381397636?text=Hello%20Nisha%20Home%20Stay%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay." rel="noopener noreferrer" target="_blank">
+<a aria-label="Chat with Nisha Home Stay on WhatsApp" data-i18n-aria="wa_float_aria" class="whatsapp-float" href="https://wa.me/916381397636?text=Hello%20Nisha%20Home%20Stay%2C%20I%20would%20like%20to%20enquire%20about%20a%20stay." rel="noopener noreferrer" target="_blank">
 <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 2.5A10.5 10.5 0 1 1 10 24.6l-.5-.3-3.1.8.9-3-.3-.5A10.5 10.5 0 0 1 16 5.5zm-4.2 5c-.4 0-.8.1-1 .5-.5.5-1 1.2-1 2.3 0 2.9 3.4 6.7 6.9 7.8 2.1.7 3.5.3 4.2-.7.3-.5.5-1.5.3-1.8l-2.7-1.3c-.3-.1-.5 0-.7.3l-1 1.2c-.2.2-.4.2-.7.1-1.6-.7-2.8-1.8-3.7-3.3-.2-.3-.1-.5.1-.7l.8-1c.1-.2.2-.4.1-.7l-1.2-2.6z" fill="currentColor"></path></svg>
-<span>Chat with us</span>
+<span data-i18n="wa_float_text">Chat with us</span>
 </a>
 <script src="../../translations.js"></script>
 <script defer="" src="../../script.js"></script>

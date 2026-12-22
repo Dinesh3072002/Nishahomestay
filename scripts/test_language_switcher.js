@@ -89,11 +89,11 @@ function startServer() {
     assert(ariaExpanded === 'true', `Button aria-expanded is set to "true"`);
 
     const optionCount = await page.$$eval('.lang-option', els => els.length);
-    assert(optionCount === 3, `Dropdown contains exactly 3 language options (found ${optionCount})`);
+    assert(optionCount === 4, `Dropdown contains 4 language options (found ${optionCount})`);
 
     const optionLabels = await page.$$eval('.lang-option', els => els.map(e => e.textContent.trim()));
-    assert(optionLabels.includes('English') && optionLabels.includes('தமிழ்') && optionLabels.includes('हिन्दी'), 
-      `Dropdown has English, தமிழ், हिन्दी options: [${optionLabels.join(', ')}]`);
+    assert(optionLabels.includes('English') && optionLabels.includes('தமிழ்') && optionLabels.includes('हिन्दी') && optionLabels.includes('മലയാളം'), 
+      `Dropdown has English, தமிழ், हिन्दी, മലയാളം options: [${optionLabels.join(', ')}]`);
 
     console.log('\n--- 3. Switching to Tamil ---');
     await page.click('.lang-option[data-lang="ta"]');

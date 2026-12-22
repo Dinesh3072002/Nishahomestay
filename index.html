@@ -5,6 +5,29 @@
 <meta content="gPRlBsBqPMk6VTW8BC77uZXi56pTq6n6m1j-8KFd0C4" name="google-site-verification"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="#18221d" name="theme-color"/>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DC5HGC9RF1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.gtag = gtag;
+  (function(){
+    try {
+      var u = new URL(window.location.href);
+      var changed = false;
+      ['name','phone','mobile','tel','email','mail','message','msg','text','whatsapp'].forEach(function(k){
+        if (u.searchParams.has(k)) { u.searchParams.delete(k); changed = true; }
+      });
+      if (changed && window.history && window.history.replaceState) {
+        window.history.replaceState(null, '', u.pathname + u.search + u.hash);
+      }
+    } catch (e) {}
+  })();
+  gtag('js', new Date());
+  gtag('config', 'G-DC5HGC9RF1', {
+    page_referrer: document.referrer ? document.referrer.split('?')[0] : ''
+  });
+</script>
 <title>Stay Near Isha Yoga Center Coimbatore | Nisha Home Stay</title>
 <meta content="Looking for a homestay &amp; stay near Isha Yoga Center Coimbatore? Nisha Home Stay offers furnished AC &amp; Non-AC rooms with attached baths from ₹1,500. Call now!" name="description"/>
 <meta content="Nisha Home Stay" name="author"/>
@@ -40,9 +63,10 @@
 <meta content="Nisha Home Stay in Semmedu, Coimbatore, near Isha Yoga Center" name="twitter:image:alt"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;family=Noto+Sans+Tamil:wght@400;500;600;700&amp;family=Noto+Sans+Devanagari:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;family=Noto+Sans+Tamil:wght@400;500;600;700&amp;family=Noto+Sans+Devanagari:wght@400;500;600;700&amp;family=Noto+Sans+Malayalam:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="style.css" rel="stylesheet"/>
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -69,7 +93,7 @@
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "330/1, NGR Street",
-        "addressLocality": "Semmedu",
+        "addressLocality": "Semmedu, Coimbatore",
         "addressRegion": "Tamil Nadu",
         "postalCode": "641114",
         "addressCountry": "IN"
@@ -185,19 +209,36 @@
       ]
     },
     {
+      "@type": "WebSite",
+      "@id": "https://www.nishahomestay.com/#website",
+      "url": "https://www.nishahomestay.com/",
+      "name": "Nisha Home Stay",
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://www.nishahomestay.com/#business"
+      }
+    },
+    {
       "@type": "WebPage",
       "@id": "https://www.nishahomestay.com/#webpage",
       "url": "https://www.nishahomestay.com/",
       "name": "Stay Near Isha Yoga Center Coimbatore | Nisha Home Stay",
       "description": "Looking for a peaceful homestay & stay near Isha Yoga Center Coimbatore? Furnished 1BHK AC & Non-AC rooms in Semmedu (~1.8 km to Isha). Stays from ₹1,500.",
       "inLanguage": "en-IN",
-      "mainEntity": "https://www.nishahomestay.com/#business",
-      "about": "https://www.nishahomestay.com/#business",
+      "mainEntity": {
+        "@id": "https://www.nishahomestay.com/#business"
+      },
+      "about": {
+        "@id": "https://www.nishahomestay.com/#business"
+      },
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://www.nishahomestay.com/images/hero.webp",
         "width": 1376,
         "height": 768
+      },
+      "isPartOf": {
+        "@id": "https://www.nishahomestay.com/#website"
       }
     },
     {
@@ -299,7 +340,8 @@
       ]
     }
   ]
-}</script>
+}
+</script>
 </head>
 <body><a class="skip-link" href="#main" data-i18n="skip_content">Skip to content</a>
 <header class="header" id="header">
@@ -326,6 +368,7 @@
 <li><button class="lang-option active" data-lang="en" type="button">English</button></li>
 <li><button class="lang-option" data-lang="ta" type="button">தமிழ்</button></li>
 <li><button class="lang-option" data-lang="hi" type="button">हिन्दी</button></li>
+<li><button class="lang-option" data-lang="ml" type="button">മലയാളം</button></li>
 </ul>
 </div>
 </nav>
@@ -347,7 +390,7 @@
 <h2 class="hero-subtitle" data-i18n="hero_subtitle">In Semmedu, Coimbatore – Peaceful Stay Near Adiyogi</h2>
 <p data-i18n="hero_p">Looking for a homestay near Isha Yoga Center in Coimbatore? Nisha Home Stay offers furnished 1BHK accommodation with AC and Non-AC options for families and visitors seeking a comfortable stay near Adiyogi.</p>
 <div class="hero-actions">
-<a class="btn btn-primary" href="tel:+916381397636" data-track="hero_call">
+<a class="btn btn-primary" href="tel:+916381397636" data-track="hero_call" data-i18n="hero_call">
 <svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
 Call Now
 </a>
@@ -369,9 +412,9 @@ Call Now
 <div class="container about-grid">
 <div class="section-image reveal">
 <div class="image-frame">
-<img alt="Living room with seating at Nisha Home Stay in Semmedu" loading="lazy" src="images/nisha-living-room.webp"/>
+<img alt="Living room with seating at Nisha Home Stay in Semmedu" loading="lazy" src="images/nisha-living-room.webp" height="1600" width="1200"/>
 </div>
-<div class="experience-card"><img alt="Clean bedroom at Nisha Home Stay" loading="lazy" src="images/nisha-bedroom.webp"/><span>Feel at home</span></div>
+<div class="experience-card"><img alt="Clean bedroom at Nisha Home Stay" loading="lazy" src="images/nisha-bedroom.webp" height="1280" width="960"/><span data-i18n="trust_1_title">Feel at home</span></div>
 </div>
 <div class="section-content reveal">
 <span class="section-label" data-i18n="about_welcome_label">WELCOME TO NISHA HOME STAY</span>
@@ -447,7 +490,7 @@ Call Now
 </div>
 <div class="stay-features">
 <div class="feature-card">
-<img alt="Furnished bedroom with attached bathroom at Nisha Home Stay" loading="lazy" src="images/room1.webp"/>
+<img alt="Furnished bedroom with attached bathroom at Nisha Home Stay" loading="lazy" src="images/room1.webp" height="1280" width="1280"/>
 <span class="feature-number">01</span>
 <h3 data-i18n="stay_card1_h3">AC &amp; Non-AC Rooms Near Isha</h3>
 <p data-i18n="stay_card1_p">Stay comfortably with air conditioning or natural ventilation, private attached bathroom with hot water, Wi-Fi, and kitchen facilities.</p>
@@ -457,7 +500,7 @@ Call Now
 </div>
 </div>
 <div class="feature-card">
-<img alt="Spacious living room area for family stay near Adiyogi" loading="lazy" src="images/room2.webp"/>
+<img alt="Spacious living room area for family stay near Adiyogi" loading="lazy" src="images/room2.webp" height="1280" width="1280"/>
 <span class="feature-number">02</span>
 <h3 data-i18n="stay_card2_h3">Family Stay Near Adiyogi (Up to 7 Guests)</h3>
 <p data-i18n="stay_card2_p">Spacious living hall and bedroom layout ideal for families and group travelers visiting Isha Yoga Center together.</p>
@@ -467,7 +510,7 @@ Call Now
 </div>
 </div>
 <div class="feature-card">
-<img alt="Kitchen and utilities at Nisha Home Stay Semmedu" loading="lazy" src="images/room4.webp"/>
+<img alt="Kitchen and utilities at Nisha Home Stay Semmedu" loading="lazy" src="images/room4.webp" height="1280" width="1280"/>
 <span class="feature-number">03</span>
 <h3 data-i18n="stay_card3_h3">Long Stays &amp; Volunteer Rentals</h3>
 <p data-i18n="stay_card3_p">Looking for monthly or yearly 1BHK rental near Isha Yoga Center? Enjoy home comforts, quiet environment, and weekly/monthly rates.</p>
@@ -489,27 +532,27 @@ Call Now
 </div>
 <div class="gallery-grid">
 <button aria-label="View Exterior" class="gallery-item" data-image="images/hero.webp">
-<img alt="Exterior view of Nisha Home Stay in Semmedu" loading="lazy" src="images/hero.webp"/>
+<img alt="Exterior view of Nisha Home Stay in Semmedu" loading="lazy" src="images/hero.webp" height="768" width="1376"/>
 <span data-i18n="gallery_item_ext">Exterior ↗</span>
 </button>
 <button aria-label="View Bedroom" class="gallery-item" data-image="images/bedroom2.webp">
-<img alt="Spacious furnished bedroom at Nisha Home Stay" loading="lazy" src="images/bedroom2.webp"/>
+<img alt="Spacious furnished bedroom at Nisha Home Stay" loading="lazy" src="images/bedroom2.webp" height="1600" width="1200"/>
 <span data-i18n="gallery_item_bed">Bedroom ↗</span>
 </button>
 <button aria-label="View Living room" class="gallery-item" data-image="images/living-room2.webp">
-<img alt="Furnished living room at Nisha Home Stay" loading="lazy" src="images/living-room2.webp"/>
+<img alt="Furnished living room at Nisha Home Stay" loading="lazy" src="images/living-room2.webp" height="1600" width="1200"/>
 <span data-i18n="gallery_item_living">Living room ↗</span>
 </button>
 <button aria-label="View Kitchen" class="gallery-item" data-image="images/kitchen2.webp">
-<img alt="Kitchen space at Nisha Home Stay" loading="lazy" src="images/kitchen2.webp"/>
+<img alt="Kitchen space at Nisha Home Stay" loading="lazy" src="images/kitchen2.webp" height="1600" width="1200"/>
 <span data-i18n="gallery_item_kitchen">Kitchen ↗</span>
 </button>
 <button aria-label="View Bathroom" class="gallery-item" data-image="images/bathroom2.webp">
-<img alt="Clean attached bathroom with water heater at Nisha Home Stay" loading="lazy" src="images/bathroom2.webp"/>
+<img alt="Clean attached bathroom with water heater at Nisha Home Stay" loading="lazy" src="images/bathroom2.webp" height="1600" width="1200"/>
 <span data-i18n="gallery_item_bath">Bathroom ↗</span>
 </button>
 <button aria-label="View Surroundings" class="gallery-item" data-image="images/surroundings.webp">
-<img alt="Green mountain surroundings in Semmedu near Velliangiri Hills" loading="lazy" src="images/surroundings.webp"/>
+<img alt="Green mountain surroundings in Semmedu near Velliangiri Hills" loading="lazy" src="images/surroundings.webp" height="1008" width="1408"/>
 <span data-i18n="gallery_item_surround">Surroundings ↗</span>
 </button>
 </div>
@@ -524,53 +567,53 @@ Call Now
 <div class="amenities-grid">
 <div class="amenity">
 <span><svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M12 2v20 M3.3 7l17.4 10 M3.3 17 20.7 7 M9 4l3 3 3-3 M9 20l3-3 3 3"></path></svg></span>
-<h3>Air Conditioning</h3>
-<p>Cool AC rooms for complete comfort.</p>
+<h3 data-i18n="amenity_ac_title">Air Conditioning</h3>
+<p data-i18n="amenity_ac_desc">Cool AC rooms for complete comfort.</p>
 </div>
 <div class="amenity">
 <span><svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M2 8a16 16 0 0 1 20 0 M5 12a11 11 0 0 1 14 0 M8 16a6 6 0 0 1 8 0"></path><circle cx="12" cy="20" r="1"></circle></svg></span>
-<h3>High-Speed Wi-Fi</h3>
-<p>Seamless internet access for guests.</p>
+<h3 data-i18n="amenity_wifi_title">High-Speed Wi-Fi</h3>
+<p data-i18n="amenity_wifi_desc">Seamless internet access for guests.</p>
 </div>
 <div class="amenity">
 <span><svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M12 2S4 11 4 16a8 8 0 0 0 16 0c0-5-8-14-8-14Z"></path></svg></span>
-<h3>Attached Bathrooms</h3>
-<p>Private clean bathroom with hot water.</p>
+<h3 data-i18n="amenity_bath_title">Attached Bathrooms</h3>
+<p data-i18n="amenity_bath_desc">Private clean bathroom with hot water.</p>
 </div>
 <div class="amenity">
 <span><svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><rect height="20" rx="2" width="14" x="5" y="2"></rect><path d="M5 10h14 M8 5v2 M8 13v4"></path></svg></span>
-<h3>Refrigerator</h3>
-<p>Store your fresh fruits and essentials.</p>
+<h3 data-i18n="amenity_fridge_title">Refrigerator</h3>
+<p data-i18n="amenity_fridge_desc">Store your fresh fruits and essentials.</p>
 </div>
 <div class="amenity">
 <span><svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><rect height="20" rx="2" width="18" x="3" y="2"></rect><circle cx="12" cy="14" r="5"></circle><path d="M6 5h2 M11 5h2 M7 14q3-3 5 0t5 0"></path></svg></span>
-<h3>Washing Machine</h3>
-<p>Convenient laundry for longer stays.</p>
+<h3 data-i18n="amenity_wm_title">Washing Machine</h3>
+<p data-i18n="amenity_wm_desc">Convenient laundry for longer stays.</p>
 </div>
 <div class="amenity">
 <span><svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v11H3Z M9 21v-8h6v8"></path></svg></span>
-<h3>Secure Parking</h3>
-<p>On-site parking for cars and two-wheelers.</p>
+<h3 data-i18n="amenity_parking_title">Secure Parking</h3>
+<p data-i18n="amenity_parking_desc">On-site parking for cars and two-wheelers.</p>
 </div>
 <div class="amenity">
 <span><svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-13h-7Z"></path></svg></span>
-<h3>Power Backup</h3>
-<p>Inverter backup for uninterrupted light &amp; fan.</p>
+<h3 data-i18n="amenity_power_title">Power Backup</h3>
+<p data-i18n="amenity_power_desc">Inverter backup for uninterrupted light &amp; fan.</p>
 </div>
 <div class="amenity">
 <span><svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M20 3C8 1 2 7 5 16c9 5 17-1 15-13Z M3 22 16 9"></path></svg></span>
-<h3>Meditation Space</h3>
-<p>Quiet setting for your daily yoga practices.</p>
+<h3 data-i18n="amenity_meditation_title">Meditation Space</h3>
+<p data-i18n="amenity_meditation_desc">Quiet setting for your daily yoga practices.</p>
 </div>
 <div class="amenity">
 <span><svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="5" cy="17" r="4"></circle><circle cx="19" cy="17" r="4"></circle><path d="m5 17 5-10 5 10H5 M8 7h5 M17 3h3l-4 10"></path></svg></span>
-<h3>Scooter Rental</h3>
-<p>Easy two-wheeler rental to commute to Isha.</p>
+<h3 data-i18n="amenity_scooter_title">Scooter Rental</h3>
+<p data-i18n="amenity_scooter_desc">Easy two-wheeler rental to commute to Isha.</p>
 </div>
 <div class="amenity">
 <span><svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="m16 8-3 6-5 2 3-6Z"></path></svg></span>
-<h3>Local Guidance</h3>
-<p>Advice on ashram timings, buses and cabs.</p>
+<h3 data-i18n="amenity_guide_title">Local Guidance</h3>
+<p data-i18n="amenity_guide_desc">Advice on ashram timings, buses and cabs.</p>
 </div>
 </div>
 </div>
@@ -584,49 +627,49 @@ Call Now
 </div>
 <div class="pricing-grid">
 <article class="price-card reveal">
-<span class="price-guests">1 GUEST</span>
+<span class="price-guests" data-i18n="price_guest_1_upper">1 GUEST</span>
 <div class="price"><small>₹</small>1,500</div>
 <span class="price-period" data-i18n="price_per_24h">per 24-hour stay</span>
 <div class="price-divider"></div>
 <p data-i18n="price_1_desc">Ideal for solo spiritual seekers &amp; meditators.</p>
-<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_1">Call to Book: +91 63813 97636</a>
+<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_1" data-i18n="price_call_prefix">Call to Book: +91 63813 97636</a>
 <a class="price-link-sub" href="#bookingForm" data-track="pricing_whatsapp_1">Or Send WhatsApp Enquiry →</a>
 </article>
 <article class="price-card reveal">
-<span class="price-guests">2 GUESTS</span>
+<span class="price-guests" data-i18n="price_guest_2_upper">2 GUESTS</span>
 <div class="price"><small>₹</small>2,000</div>
 <span class="price-period" data-i18n="price_per_24h">per 24-hour stay</span>
 <div class="price-divider"></div>
 <p data-i18n="price_2_desc">Ideal for couples or two friends.</p>
-<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_2">Call to Book: +91 63813 97636</a>
+<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_2" data-i18n="price_call_prefix">Call to Book: +91 63813 97636</a>
 <a class="price-link-sub" href="#bookingForm" data-track="pricing_whatsapp_2">Or Send WhatsApp Enquiry →</a>
 </article>
 <article class="price-card reveal">
-<span class="price-guests">3 GUESTS</span>
+<span class="price-guests" data-i18n="price_guest_3_upper">3 GUESTS</span>
 <div class="price"><small>₹</small>2,500</div>
 <span class="price-period" data-i18n="price_per_24h">per 24-hour stay</span>
 <div class="price-divider"></div>
 <p data-i18n="price_3_desc">Spacious accommodation for small families.</p>
-<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_3">Call to Book: +91 63813 97636</a>
+<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_3" data-i18n="price_call_prefix">Call to Book: +91 63813 97636</a>
 <a class="price-link-sub" href="#bookingForm" data-track="pricing_whatsapp_3">Or Send WhatsApp Enquiry →</a>
 </article>
 <article class="price-card featured reveal">
 <span class="popular" data-i18n="price_popular_badge">POPULAR</span>
-<span class="price-guests">4–5 GUESTS</span>
+<span class="price-guests" data-i18n="price_guest_4_5_upper">4–5 GUESTS</span>
 <div class="price"><small>₹</small>3,000</div>
 <span class="price-period" data-i18n="price_per_24h">per 24-hour stay</span>
 <div class="price-divider"></div>
 <p data-i18n="price_4_desc">Comfortable choice for families and group visits.</p>
-<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_4">Call to Book: +91 63813 97636</a>
+<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_4" data-i18n="price_call_prefix">Call to Book: +91 63813 97636</a>
 <a class="price-link-sub" href="#bookingForm" data-track="pricing_whatsapp_4">Or Send WhatsApp Enquiry →</a>
 </article>
 <article class="price-card reveal">
-<span class="price-guests">6–7 GUESTS</span>
+<span class="price-guests" data-i18n="price_guest_6_7_upper">6–7 GUESTS</span>
 <div class="price"><small>₹</small>3,500</div>
 <span class="price-period" data-i18n="price_per_24h">per 24-hour stay</span>
 <div class="price-divider"></div>
 <p data-i18n="price_6_desc">Maximum unit capacity for full family stay.</p>
-<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_6">Call to Book: +91 63813 97636</a>
+<a class="price-link price-call" href="tel:+916381397636" data-track="pricing_call_6" data-i18n="price_call_prefix">Call to Book: +91 63813 97636</a>
 <a class="price-link-sub" href="#bookingForm" data-track="pricing_whatsapp_6">Or Send WhatsApp Enquiry →</a>
 </article>
 </div>
@@ -672,10 +715,11 @@ Call Now
 </div>
 <div style="margin-top: 20px;">
 <a class="btn btn-outline" href="location/" data-i18n="nearby_btn_directions">Read Complete Directions &amp; Transit Guide →</a>
+<p class="small-copy" style="margin-top: 12px;" data-i18n="ctx_home_stays_html" data-i18n-html="true">Dedicated destination guides: <a href="homestay-near-isha-yoga-center/" style="color: #163d34; font-weight: 700; text-decoration: underline;">Homestay Near Isha Yoga Center</a> &bull; <a href="rooms-near-adiyogi/" style="color: #163d34; font-weight: 700; text-decoration: underline;">Rooms &amp; Stay Near Adiyogi</a></p>
 </div>
 </div>
 <div class="nearby-image reveal">
-<img alt="Scenic mountain surroundings near Nisha Home Stay in Semmedu" loading="lazy" src="images/surroundings.webp"/>
+<img alt="Scenic mountain surroundings near Nisha Home Stay in Semmedu" loading="lazy" src="images/surroundings.webp" height="1008" width="1408"/>
 <div class="location-badge">
 <span><svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>
 <div>
@@ -701,7 +745,7 @@ Call Now
 <section class="section food-section">
 <div class="container food-grid">
 <div class="food-image reveal">
-<img alt="South Indian home cooked vegetarian meals prepared at Nisha Home Stay" loading="lazy" src="images/food2.webp"/>
+<img alt="South Indian home cooked vegetarian meals prepared at Nisha Home Stay" loading="lazy" src="images/food2.webp" height="554" width="554"/>
 </div>
 <div class="food-content reveal">
 <span class="section-label" data-i18n="food_label">HOME COOKED MEALS</span>
@@ -724,45 +768,45 @@ Call Now
 <div class="reviews-grid">
 <article class="review-card reveal">
 <img alt="Google" class="google-mark" height="24" src="images/google-g.svg" width="24"/>
-<p>"Nisha Homestay is the one homestay you can have a peaceful experience at. Very silent and peaceful. Both Nisha mam and her son Ashwin took good care during our stay. They even prepared good food at very short notice and provided us during dinner and breakfast. Easy to reach to Isha foundation as it is only 10 mins away."</p>
+<p data-i18n="review_q1">"Nisha Homestay is the one homestay you can have a peaceful experience at. Very silent and peaceful. Both Nisha mam and her son Ashwin took good care during our stay. They even prepared good food at very short notice and provided us during dinner and breakfast. Easy to reach to Isha foundation as it is only 10 mins away."</p>
 <div class="review-author">
 <span>SA</span>
 <div>
 <strong>Smart Abdulla</strong>
-<small>Google Review</small>
+<small data-i18n="review_google_label">Google Review</small>
 </div>
 </div>
-<a class="review-source" href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank">Visit Google listing ↗</a>
+<a class="review-source" href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank" data-i18n="review_visit_listing">Visit Google listing ↗</a>
 </article>
 <article class="review-card reveal">
 <img alt="Google" class="google-mark" height="24" src="images/google-g.svg" width="24"/>
-<p>"Very clean and very hospitable, highly recommended, they can also arrange home cooked food if needed. Thank you!"</p>
+<p data-i18n="review_q2">"Very clean and very hospitable, highly recommended, they can also arrange home cooked food if needed. Thank you!"</p>
 <div class="review-author">
 <span>AR</span>
 <div>
 <strong>Aparna Raul</strong>
-<small>Google Review</small>
+<small data-i18n="review_google_label">Google Review</small>
 </div>
 </div>
-<a class="review-source" href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank">Visit Google listing ↗</a>
+<a class="review-source" href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank" data-i18n="review_visit_listing">Visit Google listing ↗</a>
 </article>
 <article class="review-card reveal">
 <img alt="Google" class="google-mark" height="24" src="images/google-g.svg" width="24"/>
-<p>"I stayed here while preparing for Samyama. The hosts provided an exceptionally peaceful atmosphere; they were non-intrusive, responsive, and deeply caring. The food was freshly prepared according to the program's dietary requirements. Thank you from the bottom of my heart for an incredible stay!"</p>
+<p data-i18n="review_q3">"I stayed here while preparing for Samyama. The hosts provided an exceptionally peaceful atmosphere; they were non-intrusive, responsive, and deeply caring. The food was freshly prepared according to the program's dietary requirements. Thank you from the bottom of my heart for an incredible stay!"</p>
 <div class="review-author">
 <span>S</span>
 <div>
 <strong>Shambu</strong>
-<small>Google Review</small>
+<small data-i18n="review_google_label">Google Review</small>
 </div>
 </div>
-<a class="review-source" href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank">Visit Google listing ↗</a>
+<a class="review-source" href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank" data-i18n="review_visit_listing">Visit Google listing ↗</a>
 </article>
 </div>
 <div class="verified-excerpts">
-<p>“They make incredible home cooked meals and offer fresh fruit.” <strong>— Gisela Dés Alcala</strong></p>
-<p>“Superb place to stay here good and clean rooms superb service.” <strong>— mahesh iyyappan</strong></p>
-<a href="https://www.google.com.pk/travel/hotels/entity/CgsIseun8ZDT5_X5ARAB" rel="noopener noreferrer" target="_blank">Review excerpts on Google Travel ↗</a>
+<p data-i18n="review_ex1_html">“They make incredible home cooked meals and offer fresh fruit.” <strong>— Gisela Dés Alcala</strong></p>
+<p data-i18n="review_ex2_html">“Superb place to stay here good and clean rooms superb service.” <strong>— mahesh iyyappan</strong></p>
+<a href="https://www.google.com.pk/travel/hotels/entity/CgsIseun8ZDT5_X5ARAB" rel="noopener noreferrer" target="_blank" data-i18n="review_excerpts_link">Review excerpts on Google Travel ↗</a>
 </div>
 <div class="reviews-cta reveal">
 <a class="text-link" href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank" data-i18n="reviews_all_link">Read all Google reviews →</a>
@@ -957,7 +1001,7 @@ Call Now
 <span><svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>
 <div>
 <strong>330/1, NGR Street</strong>
-<p>Semmedu, Coimbatore, Tamil Nadu 641114</p>
+<p data-i18n="addr_city">Semmedu, Coimbatore, Tamil Nadu 641114</p>
 </div>
 </div>
 </div>
@@ -990,8 +1034,8 @@ Call Now
 <h4 data-i18n="footer_col_contact">Direct Booking</h4>
 <a href="tel:+916381397636" style="color: #edbd65; font-weight: 700;">+91 63813 97636 (Call)</a>
 <a href="https://wa.me/916381397636" rel="noopener noreferrer" target="_blank">WhatsApp Chat</a>
-<span>330/1, NGR Street, Semmedu</span>
-<span>Coimbatore, Tamil Nadu 641114</span>
+<span data-i18n="addr_line1">330/1, NGR Street, Semmedu</span>
+<span data-i18n="addr_line2">Coimbatore, Tamil Nadu 641114</span>
 </div>
 </div>
 <div class="container">
@@ -1068,14 +1112,14 @@ Call Now
 <textarea id="popup-message" name="message" placeholder="For example: AC/Non-AC preference, arrival time..." data-i18n-placeholder="form_message_placeholder" rows="2"></textarea>
 </div>
 <button class="btn btn-dark btn-full" type="submit" data-i18n="form_submit_full">Send enquiry on WhatsApp</button>
-<p class="form-note">Your request will open WhatsApp. Your stay is confirmed when availability is verified.</p>
+<p class="form-note" data-i18n="form_note">Your request will open WhatsApp. Your stay is confirmed when availability is verified.</p>
 </form>
 <a class="popup-whatsapp" href="tel:+916381397636" style="color: #163d34; font-weight: 700; margin-top: 10px;">Or Call directly: +91 63813 97636</a>
 <button class="dialog-later" data-close="">Just exploring for now</button>
 </dialog>
 <dialog aria-label="Property photo" class="lightbox" id="lightbox">
 <button aria-label="Close photo" class="dialog-close" data-close="">×</button>
-<img alt="Property photo" id="lightboxImage" src="images/hero.webp"/>
+<img alt="Property photo" id="lightboxImage" src="images/hero.webp" height="768" width="1376"/>
 </dialog>
 <script src="translations.js"></script>
 <script defer="" src="script.js"></script>

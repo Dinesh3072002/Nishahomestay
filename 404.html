@@ -4,22 +4,45 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="#18221d" name="theme-color"/>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DC5HGC9RF1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.gtag = gtag;
+  (function(){
+    try {
+      var u = new URL(window.location.href);
+      var changed = false;
+      ['name','phone','mobile','tel','email','mail','message','msg','text','whatsapp'].forEach(function(k){
+        if (u.searchParams.has(k)) { u.searchParams.delete(k); changed = true; }
+      });
+      if (changed && window.history && window.history.replaceState) {
+        window.history.replaceState(null, '', u.pathname + u.search + u.hash);
+      }
+    } catch (e) {}
+  })();
+  gtag('js', new Date());
+  gtag('config', 'G-DC5HGC9RF1', {
+    page_referrer: document.referrer ? document.referrer.split('?')[0] : ''
+  });
+</script>
 <title>Page Not Found (404) | Nisha Home Stay Semmedu</title>
 <meta content="The page you requested could not be found. Return to Nisha Home Stay homepage or call +91 63813 97636 for room bookings near Isha Yoga Center." name="description"/>
 <meta content="noindex, follow" name="robots"/>
-<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="../favicon.ico" rel="icon" sizes="48x48"/>
-<link href="../favicon-192.png" rel="icon" sizes="192x192" type="image/png"/>
-<link href="../apple-touch-icon.png" rel="apple-touch-icon"/>
+<link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/favicon.ico" rel="icon" sizes="48x48"/>
+<link href="/favicon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="/apple-touch-icon.png" rel="apple-touch-icon"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-<link href="style.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans+Devanagari:wght@400;500;600;700&amp;family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link href="/style.css" rel="stylesheet"/>
 </head>
 <body>
 <header class="header" id="header" style="position: relative; background: #12392f;">
 <div class="container nav-container">
-<a class="logo" href="/"><img alt="Nisha Home Stay Logo" class="brand-emblem" height="54" src="images/nisha-logo-small.webp" width="54"/><span class="logo-text"><strong>NISHA HOME STAY</strong><small>STAY · RELAX · RECONNECT</small></span></a>
+<a class="logo" href="/"><img alt="Nisha Home Stay Logo" class="brand-emblem" height="54" src="/images/nisha-logo-small.webp" width="54"/><span class="logo-text"><strong>NISHA HOME STAY</strong><small>STAY · RELAX · RECONNECT</small></span></a>
 <nav class="nav" id="nav">
 <a href="/" data-i18n="nav_home">Home</a>
 <a href="/rooms/" data-i18n="nav_rooms">Rooms</a>
@@ -27,7 +50,9 @@
 <a href="/rooms-near-adiyogi/" data-i18n="nav_near_adiyogi">Near Adiyogi</a>
 <a href="/blog/" data-i18n="nav_blog">Blog</a>
 <a href="/location/" data-i18n="nav_location">Location</a>
+<a href="/#pricing" data-i18n="nav_pricing">Pricing</a>
 <a class="nav-call" href="tel:+916381397636" data-i18n="nav_call"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg> Call Now</a>
+<a class="nav-whatsapp" href="/#booking" data-i18n="nav_book">Book / Enquire <span>→</span></a>
 <div class="lang-selector" id="langSelector">
 <button aria-expanded="false" aria-haspopup="true" aria-label="Change language" class="lang-btn" id="langBtn" type="button" data-i18n-aria="lang_btn_aria">
 <svg aria-hidden="true" class="lang-globe-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
@@ -39,6 +64,7 @@
 <li role="presentation"><button type="button" class="lang-option active" role="option" aria-selected="true" data-lang="en">English</button></li>
 <li role="presentation"><button type="button" class="lang-option" role="option" aria-selected="false" data-lang="ta">தமிழ்</button></li>
 <li role="presentation"><button type="button" class="lang-option" role="option" aria-selected="false" data-lang="hi">हिन्दी</button></li>
+<li role="presentation"><button type="button" class="lang-option" role="option" aria-selected="false" data-lang="ml">മലയാളം</button></li>
 </ul>
 </div>
 </nav>
@@ -51,21 +77,21 @@
 <main id="main">
 <section class="section" style="padding: 100px 0; text-align: center;">
 <div class="container" style="max-width: 650px;">
-<span class="section-label">PAGE NOT FOUND</span>
+<span class="section-label" data-i18n="sp_339">PAGE NOT FOUND</span>
 <h1 style="font-size: clamp(40px, 5vw, 64px); margin-bottom: 20px;" data-i18n="error_404_h1">404 Error</h1>
-<p class="lead" style="font-size: 18px; color: var(--muted); margin-bottom: 30px;">The page you are looking for may have moved, been renamed, or is temporarily unavailable. Let us help you find the right place.</p>
+<p class="lead" style="font-size: 18px; color: var(--muted); margin-bottom: 30px;" data-i18n="sp_340">The page you are looking for may have moved, been renamed, or is temporarily unavailable. Let us help you find the right place.</p>
 <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; margin-bottom: 40px;">
-<a class="btn btn-primary" href="/">Return to Home</a>
-<a class="btn btn-outline" href="/rooms/">View Rooms &amp; Tariff</a>
-<a class="btn btn-dark" href="tel:+916381397636">Call +91 63813 97636</a>
+<a class="btn btn-primary" href="/" data-i18n="sp_341">Return to Home</a>
+<a class="btn btn-outline" href="/rooms/" data-i18n="sp_342">View Rooms &amp; Tariff</a>
+<a class="btn btn-dark" href="tel:+916381397636" data-i18n="about_btn_call">Call +91 63813 97636</a>
 </div>
 <div style="background: #fff; border: 1px solid #e7e5dc; border-radius: 8px; padding: 25px; text-align: left;">
-<h3 style="margin-top: 0; font-size: 18px;">Quick Links</h3>
+<h3 style="margin-top: 0; font-size: 18px;" data-i18n="sp_343">Quick Links</h3>
 <ul style="padding-left: 20px; line-height: 2; margin: 0; font-size: 14px;">
-<li><a href="/homestay-near-isha-yoga-center/" style="text-decoration: underline; color: #163d34;">Homestay Near Isha Yoga Center (~1.8 km)</a></li>
-<li><a href="/rooms-near-adiyogi/" style="text-decoration: underline; color: #163d34;">Rooms Near Adiyogi Shiva Statue</a></li>
-<li><a href="/rooms/" style="text-decoration: underline; color: #163d34;">AC &amp; Non-AC 1BHK Rooms with Attached Bathrooms</a></li>
-<li><a href="/location/" style="text-decoration: underline; color: #163d34;">Location &amp; Driving Directions to Semmedu</a></li>
+<li data-i18n="sp_344_html"><a href="/homestay-near-isha-yoga-center/" style="text-decoration: underline; color: #163d34;">Homestay Near Isha Yoga Center (~1.8 km)</a></li>
+<li data-i18n="sp_345_html"><a href="/rooms-near-adiyogi/" style="text-decoration: underline; color: #163d34;">Rooms Near Adiyogi Shiva Statue</a></li>
+<li data-i18n="sp_346_html"><a href="/rooms/" style="text-decoration: underline; color: #163d34;">AC &amp; Non-AC 1BHK Rooms with Attached Bathrooms</a></li>
+<li data-i18n="sp_347_html"><a href="/location/" style="text-decoration: underline; color: #163d34;">Location &amp; Driving Directions to Semmedu</a></li>
 </ul>
 </div>
 </div>
@@ -75,32 +101,32 @@
 <footer class="footer">
 <div class="container footer-grid">
 <div class="footer-brand">
-<a class="logo logo-footer" href="/"><img alt="Nisha Home Stay Logo" class="brand-emblem" height="54" src="images/nisha-logo-small.webp" width="54"/><span class="logo-text"><strong>NISHA HOME STAY</strong><small>STAY · RELAX · RECONNECT</small></span></a>
-<p>Peaceful furnished AC &amp; Non-AC 1BHK rooms with attached bathrooms in Semmedu, approximately 1.8 km from Isha Yoga Center.</p>
+<a class="logo logo-footer" href="/"><img alt="Nisha Home Stay Logo" class="brand-emblem" height="54" src="/images/nisha-logo-small.webp" width="54"/><span class="logo-text"><strong>NISHA HOME STAY</strong><small>STAY · RELAX · RECONNECT</small></span></a>
+<p data-i18n="sp_135">Peaceful furnished AC &amp; Non-AC 1BHK rooms with attached bathrooms in Semmedu, approximately 1.8 km from Isha Yoga Center.</p>
 </div>
 <div class="footer-column">
-<h4>Explore</h4>
-<a href="/rooms/">Rooms &amp; Rates</a>
-<a href="/homestay-near-isha-yoga-center/">Near Isha Yoga Center</a>
-<a href="/budget-stay-isha/">Budget Stay Near Isha</a>
-<a href="/rooms-near-adiyogi/">Near Adiyogi</a>
-<a href="/blog/">Travel Blog &amp; Guides</a>
-<a href="/location/">Location &amp; Directions</a>
+<h4 data-i18n="footer_sub_explore">Explore</h4>
+<a href="/rooms/" data-i18n="sub_rooms_rates">Rooms &amp; Rates</a>
+<a href="/homestay-near-isha-yoga-center/" data-i18n="sub_near_isha">Near Isha Yoga Center</a>
+<a href="/budget-stay-isha/" data-i18n="sub_budget_isha">Budget Stay Near Isha</a>
+<a href="/rooms-near-adiyogi/" data-i18n="sub_near_adiyogi">Near Adiyogi</a>
+<a href="/blog/" data-i18n="sub_blog_guides">Travel Blog &amp; Guides</a>
+<a href="/location/" data-i18n="sub_loc_dir">Location &amp; Directions</a>
 </div>
 <div class="footer-column">
-<h4>Nearby</h4>
+<h4 data-i18n="sp_348">Nearby</h4>
 <a href="https://maps.app.goo.gl/ekVWqvEzYhHTfuY78" rel="noopener noreferrer" target="_blank">Isha Yoga Center</a>
 <a href="https://maps.app.goo.gl/FvzeuENUoS5MA2Un6" rel="noopener noreferrer" target="_blank">Adiyogi</a>
 </div>
 <div class="footer-column">
-<h4>Direct Booking</h4>
+<h4 data-i18n="footer_sub_booking">Direct Booking</h4>
 <a href="tel:+916381397636" style="color: #edbd65; font-weight: 700;">+91 63813 97636</a>
 <a href="https://wa.me/916381397636" rel="noopener noreferrer" target="_blank">WhatsApp</a>
 </div>
 </div>
 </footer>
-<script src="translations.js"></script>
-<script defer="" src="script.js"></script>
+<script src="/translations.js"></script>
+<script defer="" src="/script.js"></script>
 </body>
 </html>
 

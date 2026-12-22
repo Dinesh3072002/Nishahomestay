@@ -4,6 +4,29 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="#18221d" name="theme-color"/>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DC5HGC9RF1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  window.gtag = gtag;
+  (function(){
+    try {
+      var u = new URL(window.location.href);
+      var changed = false;
+      ['name','phone','mobile','tel','email','mail','message','msg','text','whatsapp'].forEach(function(k){
+        if (u.searchParams.has(k)) { u.searchParams.delete(k); changed = true; }
+      });
+      if (changed && window.history && window.history.replaceState) {
+        window.history.replaceState(null, '', u.pathname + u.search + u.hash);
+      }
+    } catch (e) {}
+  })();
+  gtag('js', new Date());
+  gtag('config', 'G-DC5HGC9RF1', {
+    page_referrer: document.referrer ? document.referrer.split('?')[0] : ''
+  });
+</script>
 <title>Location &amp; Directions to Nisha Home Stay | Semmedu, Coimbatore</title>
 <meta content="Get directions and travel details to Nisha Home Stay at 330/1 NGR Street, Semmedu. Located approximately 1.8 km (8 mins) from Isha Yoga Center. Call +91 63813 97636." name="description"/>
 <meta content="Nisha Home Stay" name="author"/>
@@ -33,9 +56,10 @@
 <meta content="https://www.nishahomestay.com/images/hero.webp" name="twitter:image"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Sans+Devanagari:wght@400;500;600;700&amp;family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
 <link href="../style.css" rel="stylesheet"/>
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -50,7 +74,7 @@
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "330/1, NGR Street",
-        "addressLocality": "Semmedu",
+        "addressLocality": "Semmedu, Coimbatore",
         "addressRegion": "Tamil Nadu",
         "postalCode": "641114",
         "addressCountry": "IN"
@@ -61,16 +85,38 @@
         "longitude": 76.7594586
       },
       "hasMap": "https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8",
-      "numberOfRooms": 3
+      "numberOfRooms": 3,
+      "image": "https://www.nishahomestay.com/images/hero.webp",
+      "logo": "https://www.nishahomestay.com/images/nisha-logo-small.webp",
+      "checkinTime": "12:00",
+      "checkoutTime": "11:00"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.nishahomestay.com/#website",
+      "url": "https://www.nishahomestay.com/",
+      "name": "Nisha Home Stay",
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://www.nishahomestay.com/#business"
+      }
     },
     {
       "@type": "WebPage",
       "@id": "https://www.nishahomestay.com/location/#webpage",
       "url": "https://www.nishahomestay.com/location/",
       "name": "Location & Directions to Nisha Home Stay | Semmedu, Coimbatore",
-      "about": "https://www.nishahomestay.com/#business",
+      "about": {
+        "@id": "https://www.nishahomestay.com/#business"
+      },
       "description": "Comprehensive route guide, distances, bus routes, and interactive map for reaching Nisha Home Stay in Semmedu from Coimbatore Junction, Airport, and Isha Yoga Center.",
-      "mainEntity": "https://www.nishahomestay.com/#business"
+      "mainEntity": {
+        "@id": "https://www.nishahomestay.com/#business"
+      },
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.nishahomestay.com/#website"
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -96,42 +142,35 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is the exact physical address of Nisha Home Stay?",
+          "name": "What is the easiest way to reach Nisha Home Stay from Coimbatore Railway Station?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The property address is: 330/1, NGR Street, Semmedu, Coimbatore, Tamil Nadu 641114, India. GPS Coordinates: 10.9548572° N, 76.7594586° E."
+            "text": "Taking a direct taxi or cab via Thondamuthur Road is the fastest and most convenient method (approx. 45–50 minutes). Alternatively, city bus route 14D from Gandhipuram runs directly through Semmedu."
           }
         },
         {
           "@type": "Question",
-          "name": "How far is Nisha Home Stay from Coimbatore Railway Station?",
+          "name": "Is Uber or Ola available in Semmedu?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Nisha Home Stay is approximately 28 km from Coimbatore Junction (CBE) railway station. By taxi or pre-booked cab, travel time is approximately 45 to 55 minutes via Thondamuthur Road."
+            "text": "Ola and Uber cabs can drop you off from Coimbatore airport or railway station to Semmedu. For local travel between Semmedu, Isha, and Adiyogi, local autos and taxis arranged through us are more reliable."
           }
         },
         {
           "@type": "Question",
-          "name": "How far is the property from Coimbatore International Airport (CJB)?",
+          "name": "Can I park my private car safely at Nisha Home Stay?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The homestay is approximately 38 km from Coimbatore International Airport (CJB). Taxi transit takes about 60 to 75 minutes depending on traffic."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are local buses available from Coimbatore to Semmedu?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Regular government and city buses (route 14 series such as 14D) operate from Gandhipuram and Ukkadam bus stands directly to Semmedu and Isha Yoga Center."
+            "text": "Yes. We have secure on-site vehicle parking for guests' personal cars and two-wheelers inside the premises and along NGR Street."
           }
         }
       ]
     }
   ]
-}</script>
+}
+</script>
 </head>
-<body><a class="skip-link" href="#main">Skip to content</a>
+<body><a class="skip-link" href="#main" data-i18n="skip_content">Skip to content</a>
 <header class="header" id="header">
 <div class="container nav-container">
 <a class="logo" href="../"><img alt="Nisha Home Stay Logo" class="brand-emblem" height="54" src="../images/nisha-logo-small.webp" width="54"/><span class="logo-text"><strong>NISHA HOME STAY</strong><small>STAY · RELAX · RECONNECT</small></span></a>
@@ -139,9 +178,10 @@
 <a href="../" data-i18n="nav_home">Home</a>
 <a href="../rooms/" data-i18n="nav_rooms">Rooms</a>
 <a href="../homestay-near-isha-yoga-center/" data-i18n="nav_near_isha">Near Isha</a>
-<a href="../rooms-near-adiyogi/" data-i18n="nav_near_adiyogi">Near Adiyogi</a>
+<a href="../rooms-near-adiyogi/" data-i18n="nav_near_adiyogi" data-i18n="sub_near_adiyogi">Near Adiyogi</a>
 <a href="../blog/" data-i18n="nav_blog">Blog</a>
 <a class="nav-sublink" href="../location/" style="color:#efc777;" data-i18n="nav_location">Location</a>
+<a href="../#pricing" data-i18n="nav_pricing">Pricing</a>
 <a class="nav-call" href="tel:+916381397636" data-track="header_call" data-i18n="nav_call"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg> Call Now</a>
 <a class="nav-whatsapp" href="#booking" data-i18n="nav_book">Book / Enquire <span>→</span></a>
 <div class="lang-selector" id="langSelector">
@@ -155,6 +195,7 @@
 <li role="presentation"><button type="button" class="lang-option active" role="option" aria-selected="true" data-lang="en">English</button></li>
 <li role="presentation"><button type="button" class="lang-option" role="option" aria-selected="false" data-lang="ta">தமிழ்</button></li>
 <li role="presentation"><button type="button" class="lang-option" role="option" aria-selected="false" data-lang="hi">हिन्दी</button></li>
+<li role="presentation"><button type="button" class="lang-option" role="option" aria-selected="false" data-lang="ml">മലയാളം</button></li>
 </ul>
 </div>
 </nav>
@@ -165,20 +206,20 @@
 </header>
 <main id="main">
 <section class="page-hero">
-<img alt="Map and location surroundings of Nisha Home Stay in Semmedu" class="hero-image" fetchpriority="high" src="../images/hero-banner.webp"/>
+<img alt="Map and location surroundings of Nisha Home Stay in Semmedu" class="hero-image" fetchpriority="high" src="../images/hero-banner.webp" height="941" width="1672"/>
 <div class="container hero-content">
-<div class="breadcrumbs">
+<div class="breadcrumbs" data-i18n="sp_280_html">
 <a href="../">Home</a> <span>/</span> <span>Location &amp; Directions</span>
 </div>
-<span class="section-label" style="color: #edbd65;">EASY ROAD ACCESS TO ISHA &amp; ADIYOGI</span>
-<h1>Location &amp; Directions to <em>Nisha Home Stay, Semmedu</em></h1>
-<p class="lead">Conveniently situated at 330/1, NGR Street in Semmedu, Coimbatore (PIN 641114). Located directly on the western scenic corridor leading to the Velliangiri Foothills, just 8 minutes from Isha Yoga Center (~1.8 km) and 10 minutes from Adiyogi (~2.2 km).</p>
+<span class="section-label" style="color: #edbd65;" data-i18n="sp_281">EASY ROAD ACCESS TO ISHA &amp; ADIYOGI</span>
+<h1 data-i18n="loc_page_h1">Location &amp; Directions to <em>Nisha Home Stay, Semmedu</em></h1>
+<p class="lead" data-i18n="loc_page_lead">Conveniently situated at 330/1, NGR Street in Semmedu, Coimbatore (PIN 641114). Located directly on the western scenic corridor leading to the Velliangiri Foothills, just 8 minutes from Isha Yoga Center (~1.8 km) and 10 minutes from Adiyogi (~2.2 km).</p>
 <div class="hero-actions">
-<a class="btn btn-primary" href="tel:+916381397636" data-track="hero_call">
+<a class="btn btn-primary" href="tel:+916381397636" data-track="hero_call" data-i18n="hero_call">
 <svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
 Call Now
 </a>
-<a class="btn btn-light" href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank" data-track="hero_map">Google Maps ↗</a>
+<a class="btn btn-light" href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank" data-track="hero_map" data-i18n="loc_btn_map">Google Maps ↗</a>
 </div>
 </div>
 </section>
@@ -186,82 +227,85 @@ Call Now
 <section class="section">
 <div class="container">
 <div class="section-heading centered">
-<span class="section-label">KEY TRAVEL DISTANCES</span>
-<h2>Proximity to Primary Attractions &amp; Transit Hubs</h2>
-<p>Plan your journey easily with our verified distances and average drive times from Nisha Home Stay.</p>
+<span class="section-label" data-i18n="sp_282">KEY TRAVEL DISTANCES</span>
+<h2 data-i18n="sp_283">Proximity to Primary Attractions &amp; Transit Hubs</h2>
+<p data-i18n="sp_284">Plan your journey easily with our verified distances and average drive times from Nisha Home Stay.</p>
 </div>
 
 <table class="info-table">
 <thead>
 <tr>
-<th>Destination / Hub</th>
-<th>Shortest Road Distance</th>
-<th>Approximate Drive Time</th>
-<th>Recommended Mode</th>
-<th>Navigation Link</th>
+<th data-i18n="sp_285">Destination / Hub</th>
+<th data-i18n="sp_286">Shortest Road Distance</th>
+<th data-i18n="sp_287">Approximate Drive Time</th>
+<th data-i18n="sp_288">Recommended Mode</th>
+<th data-i18n="sp_289">Navigation Link</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><strong>Isha Yoga Center &amp; Dhyanalinga</strong></td>
-<td>Approximately 1.8 km</td>
-<td>8 minutes</td>
-<td>Car / Auto / Scooter</td>
-<td><a href="https://www.google.com/maps/dir/?api=1&amp;origin=10.9548572,76.7594586&amp;destination=Isha+Yoga+Center,+Coimbatore,+Tamil+Nadu&amp;travelmode=driving" rel="noopener noreferrer" target="_blank" style="color: #163d34; font-weight: 700;">Google Maps Route ↗</a></td>
+<td data-i18n="sp_290_html"><strong>Isha Yoga Center &amp; Dhyanalinga</strong></td>
+<td data-i18n="sp_291">Approximately 1.8 km</td>
+<td data-i18n="sp_292">8 minutes</td>
+<td data-i18n="sp_293">Car / Auto / Scooter</td>
+<td data-i18n="sp_294_html"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=10.9548572,76.7594586&amp;destination=Isha+Yoga+Center,+Coimbatore,+Tamil+Nadu&amp;travelmode=driving" rel="noopener noreferrer" target="_blank" style="color: #163d34; font-weight: 700;">Google Maps Route ↗</a></td>
 </tr>
 <tr>
-<td><strong>Adiyogi Shiva Statue</strong></td>
-<td>Approximately 2.2 km</td>
-<td>10 minutes</td>
-<td>Car / Auto / Scooter</td>
-<td><a href="https://www.google.com/maps/dir/?api=1&amp;origin=10.9548572,76.7594586&amp;destination=Adiyogi,+Coimbatore,+Tamil+Nadu&amp;travelmode=driving" rel="noopener noreferrer" target="_blank" style="color: #163d34; font-weight: 700;">Google Maps Route ↗</a></td>
+<td data-i18n="loc_adiyogi_name" data-i18n-html="true"><strong>Adiyogi Shiva Statue</strong></td>
+<td data-i18n="sp_295">Approximately 2.2 km</td>
+<td data-i18n="sp_296">10 minutes</td>
+<td data-i18n="sp_293">Car / Auto / Scooter</td>
+<td data-i18n="sp_297_html"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=10.9548572,76.7594586&amp;destination=Adiyogi,+Coimbatore,+Tamil+Nadu&amp;travelmode=driving" rel="noopener noreferrer" target="_blank" style="color: #163d34; font-weight: 700;">Google Maps Route ↗</a></td>
 </tr>
 <tr>
-<td><strong>Velliangiri Foothills &amp; Trekking Starting Point</strong></td>
-<td>Approximately 5 km</td>
-<td>10 minutes</td>
-<td>Car / Auto / Bike</td>
-<td><a href="https://www.google.com/maps/search/?api=1&amp;query=Velliangiri+Hills+Trekking+Starting+Point+Coimbatore" rel="noopener noreferrer" target="_blank" style="color: #163d34; font-weight: 700;">Google Maps ↗</a></td>
+<td data-i18n="sp_298_html"><strong>Velliangiri Foothills &amp; Trekking Starting Point</strong></td>
+<td data-i18n="sp_299">Approximately 5 km</td>
+<td data-i18n="sp_296">10 minutes</td>
+<td data-i18n="sp_300">Car / Auto / Bike</td>
+<td><a href="https://www.google.com/maps/search/?api=1&amp;query=Velliangiri+Hills+Trekking+Starting+Point+Coimbatore" rel="noopener noreferrer" target="_blank" style="color: #163d34; font-weight: 700;" data-i18n="loc_btn_map">Google Maps ↗</a></td>
 </tr>
 <tr>
-<td><strong>Coimbatore Junction Railway Station (CBE)</strong></td>
-<td>Approximately 28.0 km</td>
-<td>45–55 minutes</td>
-<td>Taxi / City Bus (14D)</td>
-<td><a href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank" style="color: #163d34; font-weight: 700;">Route from CBE ↗</a></td>
+<td data-i18n="loc_cbe_junction_name" data-i18n-html="true"><strong>Coimbatore Junction Railway Station (CBE)</strong></td>
+<td data-i18n="sp_301">Approximately 28.0 km</td>
+<td data-i18n="sp_302">45–55 minutes</td>
+<td data-i18n="sp_303">Taxi / City Bus (14D)</td>
+<td data-i18n="sp_304_html"><a href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank" style="color: #163d34; font-weight: 700;">Route from CBE ↗</a></td>
 </tr>
 <tr>
-<td><strong>Coimbatore International Airport (CJB)</strong></td>
-<td>Approximately 38.0 km</td>
-<td>60–75 minutes</td>
-<td>Pre-paid Taxi / Cab</td>
-<td><a href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank" style="color: #163d34; font-weight: 700;">Route from CJB ↗</a></td>
+<td data-i18n="loc_cbe_airport_name" data-i18n-html="true"><strong>Coimbatore International Airport (CJB)</strong></td>
+<td data-i18n="sp_305">Approximately 38.0 km</td>
+<td data-i18n="sp_306">60–75 minutes</td>
+<td data-i18n="sp_307">Pre-paid Taxi / Cab</td>
+<td data-i18n="sp_308_html"><a href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank" style="color: #163d34; font-weight: 700;">Route from CJB ↗</a></td>
 </tr>
 <tr>
-<td><strong>Gandhipuram Central Bus Stand</strong></td>
-<td>Approximately 29.0 km</td>
-<td>50–60 minutes</td>
-<td>Direct Bus / Taxi</td>
-<td><a href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank" style="color: #163d34; font-weight: 700;">Route ↗</a></td>
+<td data-i18n="loc_gandhipuram_name" data-i18n-html="true"><strong>Gandhipuram Central Bus Stand</strong></td>
+<td data-i18n="sp_309">Approximately 29.0 km</td>
+<td data-i18n="sp_310">50–60 minutes</td>
+<td data-i18n="sp_311">Direct Bus / Taxi</td>
+<td data-i18n="sp_312_html"><a href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank" style="color: #163d34; font-weight: 700;">Route ↗</a></td>
 </tr>
 </tbody>
 </table>
 
 <div class="spec-grid" style="margin-top: 45px;">
 <div class="spec-card">
-<h3>By Personal Car or Taxi</h3>
-<p>From Coimbatore city, take Perur Main Road or Siruvani Road through Thondamuthur. Continue westward toward Semmedu. Turn into NGR Street at Semmedu junction; our property (330/1) is clearly situated with boundary gate and parking.</p>
+<h3 data-i18n="sp_313">By Personal Car or Taxi</h3>
+<p data-i18n="sp_314">From Coimbatore city, take Perur Main Road or Siruvani Road through Thondamuthur. Continue westward toward Semmedu. Turn into NGR Street at Semmedu junction; our property (330/1) is clearly situated with boundary gate and parking.</p>
 </div>
 
 <div class="spec-card">
-<h3>By Public Bus (TNSTC)</h3>
-<p>Board the <strong>14 series buses (14D, 14C, 14E)</strong> from Gandhipuram Central Bus Stand or Ukkadam Bus Stand heading toward Isha Yoga Center / Dhyanalinga. Get down at <strong>Semmedu Bus Stop</strong>, just a 3-minute walk from our property.</p>
+<h3 data-i18n="sp_315">By Public Bus (TNSTC)</h3>
+<p data-i18n="sp_316_html">Board the <strong>14 series buses (14D, 14C, 14E)</strong> from Gandhipuram Central Bus Stand or Ukkadam Bus Stand heading toward Isha Yoga Center / Dhyanalinga. Get down at <strong>Semmedu Bus Stop</strong>, just a 3-minute walk from our property.</p>
 </div>
 
 <div class="spec-card">
-<h3>Local Transport Assistance</h3>
-<p>Need a taxi pickup from Coimbatore Railway Station or Airport? Or a two-wheeler to commute to Isha every morning? Call us in advance at <strong>+91 63813 97636</strong> and we will gladly assist with trusted local drivers and scooter rentals.</p>
+<h3 data-i18n="sp_317">Local Transport Assistance</h3>
+<p data-i18n="sp_318_html">Need a taxi pickup from Coimbatore Railway Station or Airport? Or a two-wheeler to commute to Isha every morning? Call us in advance at <strong>+91 63813 97636</strong> and we will gladly assist with trusted local drivers and scooter rentals.</p>
 </div>
+</div>
+<div style="text-align: center; margin-top: 24px;">
+<p class="small-copy" data-i18n="ctx_location_links_html" data-i18n-html="true">Browse accommodation guides: <a href="../homestay-near-isha-yoga-center/" style="color: #163d34; font-weight: 700; text-decoration: underline;">Homestay Near Isha Yoga Center</a> &bull; <a href="../rooms-near-adiyogi/" style="color: #163d34; font-weight: 700; text-decoration: underline;">Rooms Near Adiyogi</a> &bull; <a href="../rooms/" style="color: #163d34; font-weight: 700; text-decoration: underline;">View AC &amp; Non-AC 1BHK Rooms</a></p>
 </div>
 </div>
 </section>
@@ -270,11 +314,11 @@ Call Now
 <div class="container">
 <div class="location-header">
 <div>
-<span class="section-label">INTERACTIVE MAP</span>
-<h2>Find Us on Google Maps</h2>
-<p style="margin: 8px 0 0; color: var(--muted); font-size: 14px;">330/1, NGR Street, Semmedu, Coimbatore, Tamil Nadu 641114</p>
+<span class="section-label" data-i18n="sp_319">INTERACTIVE MAP</span>
+<h2 data-i18n="sp_320">Find Us on Google Maps</h2>
+<p style="margin: 8px 0 0; color: var(--muted); font-size: 14px;" data-i18n="sp_321">330/1, NGR Street, Semmedu, Coimbatore, Tamil Nadu 641114</p>
 </div>
-<a class="btn btn-outline" href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank">Open Navigation Route ↗</a>
+<a class="btn btn-outline" href="https://maps.app.goo.gl/rpPwsUReKJ6btsKZ8" rel="noopener noreferrer" target="_blank" data-i18n="sp_322">Open Navigation Route ↗</a>
 </div>
 <div class="map-wrapper">
 <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Nisha%20Home%20Stay%2C%20330%2F1%20NGR%20Street%2C%20Semmedu%2C%20Tamil%20Nadu%20641114&amp;output=embed" title="Nisha Home Stay exact map location"></iframe>
@@ -282,7 +326,7 @@ Call Now
 <span><svg aria-hidden="true" class="ui-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></svg></span>
 <div>
 <strong>Nisha Home Stay</strong>
-<p>330/1, NGR Street, Semmedu, Coimbatore 641114</p>
+<p data-i18n="sp_323">330/1, NGR Street, Semmedu, Coimbatore 641114</p>
 </div>
 </div>
 </div>
@@ -292,39 +336,39 @@ Call Now
 <section class="section faq-section" id="faq">
 <div class="container faq-grid">
 <div class="faq-intro">
-<span class="section-label">LOCATION FAQS</span>
-<h2>Frequently Asked Questions About Reaching Us</h2>
-<p>Have questions about your arrival or route? Call our hosts anytime.</p>
+<span class="section-label" data-i18n="sp_324">LOCATION FAQS</span>
+<h2 data-i18n="sp_325">Frequently Asked Questions About Reaching Us</h2>
+<p data-i18n="sp_326">Have questions about your arrival or route? Call our hosts anytime.</p>
 <div style="margin-top: 15px;">
-<a class="btn btn-primary" href="tel:+916381397636" data-track="faq_call">Call: +91 63813 97636</a>
+<a class="btn btn-primary" href="tel:+916381397636" data-track="faq_call" data-i18n="faq_btn_call">Call: +91 63813 97636</a>
 </div>
 </div>
 <div class="faq-list">
 <div class="faq-item">
-<button class="faq-question">
+<button class="faq-question" data-i18n="sp_327_html">
 <span>What is the easiest way to reach Nisha Home Stay from Coimbatore Railway Station?</span>
 <span>+</span>
 </button>
-<div class="faq-answer">
-<p>Taking a direct taxi or cab via Thondamuthur Road is the fastest and most convenient method (approx. 45–50 minutes). Alternatively, city bus route 14D from Gandhipuram runs directly through Semmedu.</p>
+<div class="faq-answer" data-i18n="sp_328_html">
+<p data-i18n="sp_329">Taking a direct taxi or cab via Thondamuthur Road is the fastest and most convenient method (approx. 45–50 minutes). Alternatively, city bus route 14D from Gandhipuram runs directly through Semmedu.</p>
 </div>
 </div>
 <div class="faq-item">
-<button class="faq-question">
+<button class="faq-question" data-i18n="sp_330_html">
 <span>Is Uber or Ola available in Semmedu?</span>
 <span>+</span>
 </button>
-<div class="faq-answer">
-<p>Ola and Uber cabs can drop you off from Coimbatore airport or railway station to Semmedu. For local travel between Semmedu, Isha, and Adiyogi, local autos and taxis arranged through us are more reliable.</p>
+<div class="faq-answer" data-i18n="sp_331_html">
+<p data-i18n="sp_332">Ola and Uber cabs can drop you off from Coimbatore airport or railway station to Semmedu. For local travel between Semmedu, Isha, and Adiyogi, local autos and taxis arranged through us are more reliable.</p>
 </div>
 </div>
 <div class="faq-item">
-<button class="faq-question">
+<button class="faq-question" data-i18n="sp_333_html">
 <span>Can I park my private car safely at Nisha Home Stay?</span>
 <span>+</span>
 </button>
-<div class="faq-answer">
-<p>Yes. We have secure on-site vehicle parking for guests' personal cars and two-wheelers inside the premises and along NGR Street.</p>
+<div class="faq-answer" data-i18n="sp_334_html">
+<p data-i18n="sp_335">Yes. We have secure on-site vehicle parking for guests' personal cars and two-wheelers inside the premises and along NGR Street.</p>
 </div>
 </div>
 </div>
@@ -334,9 +378,9 @@ Call Now
 <section class="booking-section" id="booking">
 <div class="container booking-grid">
 <div class="booking-copy">
-<span class="section-label">ARRIVE WITH EASE</span>
-<h2>Plan Your Arrival &amp; Check-In</h2>
-<p>Contact us ahead of time so we can guide your vehicle and have your 1BHK unit prepared for your arrival.</p>
+<span class="section-label" data-i18n="sp_336">ARRIVE WITH EASE</span>
+<h2 data-i18n="sp_337">Plan Your Arrival &amp; Check-In</h2>
+<p data-i18n="sp_338">Contact us ahead of time so we can guide your vehicle and have your 1BHK unit prepared for your arrival.</p>
 <div class="booking-contact">
 <div>
 <span>DIRECT PHONE (CALL)</span>
@@ -348,17 +392,17 @@ Call Now
 </div>
 </div>
 <div style="margin-top: 20px;">
-<a class="btn btn-primary" href="tel:+916381397636" data-track="booking_call">Call to Book: +91 63813 97636</a>
+<a class="btn btn-primary" href="tel:+916381397636" data-track="booking_call" data-i18n="price_call_prefix">Call to Book: +91 63813 97636</a>
 </div>
 </div>
 <form class="booking-form" id="bookingForm">
 <div class="form-row">
 <div class="form-group">
-<label for="name">Full Name *</label>
+<label for="name" data-i18n="form_name_short">Full Name *</label>
 <input autocomplete="name" id="name" name="name" placeholder="Your name" required="" type="text"/>
 </div>
 <div class="form-group">
-<label for="phone">WhatsApp Number *</label>
+<label for="phone" data-i18n="form_phone_short">WhatsApp Number *</label>
 <input autocomplete="tel" id="phone" name="phone" placeholder="+91" required="" type="tel"/>
 </div>
 </div>
@@ -399,39 +443,39 @@ Call Now
 <div class="container footer-grid">
 <div class="footer-brand">
 <a class="logo logo-footer" href="../"><img alt="Nisha Home Stay Logo" class="brand-emblem" height="54" src="../images/nisha-logo-small.webp" width="54"/><span class="logo-text"><strong>NISHA HOME STAY</strong><small>STAY · RELAX · RECONNECT</small></span></a>
-<p>Peaceful furnished AC &amp; Non-AC 1BHK rooms with attached bathrooms in Semmedu, approximately 1.8 km from Isha Yoga Center.</p>
+<p data-i18n="sp_135">Peaceful furnished AC &amp; Non-AC 1BHK rooms with attached bathrooms in Semmedu, approximately 1.8 km from Isha Yoga Center.</p>
 </div>
 <div class="footer-column">
-<h4>Explore</h4>
-<a href="../rooms/">Rooms &amp; Rates</a>
-<a href="../homestay-near-isha-yoga-center/">Near Isha Yoga Center</a>
-<a href="../budget-stay-isha/">Budget Stay Near Isha</a>
-<a href="../rooms-near-adiyogi/">Near Adiyogi</a>
-<a href="../blog/">Travel Blog &amp; Guides</a>
-<a href="../location/">Location &amp; Directions</a>
+<h4 data-i18n="footer_sub_explore">Explore</h4>
+<a href="../rooms/" data-i18n="sub_rooms_rates">Rooms &amp; Rates</a>
+<a href="../homestay-near-isha-yoga-center/" data-i18n="sub_near_isha">Near Isha Yoga Center</a>
+<a href="../budget-stay-isha/" data-i18n="sub_budget_isha">Budget Stay Near Isha</a>
+<a href="../rooms-near-adiyogi/" data-i18n="sub_near_adiyogi">Near Adiyogi</a>
+<a href="../blog/" data-i18n="sub_blog_guides">Travel Blog &amp; Guides</a>
+<a href="../location/" data-i18n="sub_loc_dir">Location &amp; Directions</a>
 </div>
 <div class="footer-column">
-<h4>Nearby Places</h4>
+<h4 data-i18n="footer_sub_nearby">Nearby Places</h4>
 <a href="https://maps.app.goo.gl/ekVWqvEzYhHTfuY78" rel="noopener noreferrer" target="_blank">Isha Yoga Center (1.8 km)</a>
 <a href="https://maps.app.goo.gl/FvzeuENUoS5MA2Un6" rel="noopener noreferrer" target="_blank">Adiyogi Shiva (2.2 km)</a>
 <a href="https://www.google.com/maps/search/?api=1&amp;query=Velliangiri+Hills+Trekking+Starting+Point+Coimbatore" rel="noopener noreferrer" target="_blank">Velliangiri Hills (5 km)</a>
 </div>
 <div class="footer-column">
-<h4>Direct Booking</h4>
+<h4 data-i18n="footer_sub_booking">Direct Booking</h4>
 <a href="tel:+916381397636" style="color: #edbd65; font-weight: 700;">+91 63813 97636 (Call)</a>
-<a href="https://wa.me/916381397636" rel="noopener noreferrer" target="_blank">WhatsApp Chat</a>
-<span>330/1, NGR Street, Semmedu</span>
-<span>Coimbatore, Tamil Nadu 641114</span>
+<a href="https://wa.me/916381397636" rel="noopener noreferrer" target="_blank" data-i18n="sub_wa_chat">WhatsApp Chat</a>
+<span data-i18n="addr_line1">330/1, NGR Street, Semmedu</span>
+<span data-i18n="addr_line2">Coimbatore, Tamil Nadu 641114</span>
 </div>
 </div>
 <div class="container">
 <div class="dev-promo-card">
 <div class="dev-card-header">
 <svg aria-hidden="true" class="dev-card-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><rect height="14" rx="2" width="20" x="2" y="3"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line><path d="m9 9-2 2 2 2"></path><path d="m15 9 2 2-2 2"></path></svg>
-<span>Website Designed &amp; Developed By</span>
+<span><span data-i18n="footer_dev_title">Website Designed &amp; Developed By</span></span>
 </div>
 <div class="dev-card-brand">DRAFT &amp; DEPLOY</div>
-<p class="dev-card-tagline">Creative Websites. Digital Growth.</p>
+<p class="dev-card-tagline" data-i18n="footer_dev_tagline">Creative Websites. Digital Growth.</p>
 <div class="dev-card-actions">
 <a aria-label="Call Draft and Deploy at 9080632021" class="dev-card-call" href="tel:+919080632021">
 <svg aria-hidden="true" class="dev-btn-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
@@ -450,9 +494,9 @@ Call Now
 </div>
 </footer>
 
-<a aria-label="Chat with Nisha Home Stay on WhatsApp" class="whatsapp-float" href="https://wa.me/916381397636?text=Hello%20Nisha%20Home%20Stay%2C%20I%20would%20like%20directions%20to%20your%20property." rel="noopener noreferrer" target="_blank">
+<a aria-label="Chat with Nisha Home Stay on WhatsApp" data-i18n-aria="wa_float_aria" class="whatsapp-float" href="https://wa.me/916381397636?text=Hello%20Nisha%20Home%20Stay%2C%20I%20would%20like%20directions%20to%20your%20property." rel="noopener noreferrer" target="_blank">
 <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 2.5A10.5 10.5 0 1 1 10 24.6l-.5-.3-3.1.8.9-3-.3-.5A10.5 10.5 0 0 1 16 5.5zm-4.2 5c-.4 0-.8.1-1 .5-.5.5-1 1.2-1 2.3 0 2.9 3.4 6.7 6.9 7.8 2.1.7 3.5.3 4.2-.7.3-.5.5-1.5.3-1.8l-2.7-1.3c-.3-.1-.5 0-.7.3l-1 1.2c-.2.2-.4.2-.7.1-1.6-.7-2.8-1.8-3.7-3.3-.2-.3-.1-.5.1-.7l.8-1c.1-.2.2-.4.1-.7l-1.2-2.6z" fill="currentColor"></path></svg>
-<span>Chat with us</span>
+<span data-i18n="wa_float_text">Chat with us</span>
 </a>
 
 <script src="../translations.js"></script>
